@@ -1,0 +1,235 @@
+/* Variant Image Swatch Styles */
+
+.swatch-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem 1rem;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.swatch-element {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.swatch-element label {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.swatch-element input[type="radio"] {
+  display: none;
+}
+
+.swatch-element input[type="radio"]:checked + .tooltip label,
+.swatch-element input[type="radio"]:checked + div label {
+  outline: 2px solid var(--color-base-accent-1);
+  outline-offset: 2px;
+  transform: scale(1.05);
+}
+
+/* Swatch Color Styling */
+.swatch-variant-color {
+  display: inline-block;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.swatch-variant-color:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.swatch-variant-color.active-swatch,
+.swatch-element input[type="radio"]:checked ~ .tooltip ~ .swatch-variant-color {
+  outline: 2px solid var(--color-base-accent-1);
+  outline-offset: 3px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Swatch Image Styling */
+.swatch-variant-image {
+  display: inline-block;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 0.4rem;
+  border: 1px solid #e0e0e0;
+  background-size: cover;
+  background-position: center;
+  background-color: #f5f5f5;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.swatch-variant-image:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transform: scale(1.02);
+}
+
+.swatch-variant-image.active-swatch,
+.swatch-element input[type="radio"]:checked ~ .tooltip ~ .swatch-variant-image {
+  outline: 2px solid var(--color-base-accent-1);
+  outline-offset: 3px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Tooltip for Swatches */
+.swatch-element .tooltip {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.swatch-element .tooltip .tooltiptext {
+  visibility: hidden;
+  background-color: var(--color-base-accent-1);
+  color: var(--color-base-background-1);
+  text-align: center;
+  border-radius: 0.4rem;
+  padding: 0.5rem 0.8rem;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 1.2rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  font-weight: 600;
+}
+
+.swatch-element .tooltip .tooltiptext::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--color-base-accent-1);
+}
+
+.swatch-element:hover .tooltip .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+
+.swatch-variant-text {
+  display: none;
+  margin-top: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  color: var(--color-base-accent-1);
+}
+
+/* Show text below swatch on mobile */
+@media screen and (max-width: 749px) {
+  .swatch-variant-text {
+    display: block;
+  }
+
+  .swatch-element .tooltip .tooltiptext {
+    display: none;
+  }
+
+  .swatch-variant-color,
+  .swatch-variant-image {
+    width: 4rem;
+    height: 4rem;
+  }
+}
+
+/* Swatch Label Hover Effects */
+.swatch-element label {
+  position: relative;
+  display: block;
+}
+
+.swatch-variant-color::after,
+.swatch-variant-image::after {
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  color: white;
+  font-weight: bold;
+  font-size: 1.5rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+  pointer-events: none;
+}
+
+.swatch-element
+  input[type="radio"]:checked
+  + .tooltip
+  ~ .swatch-variant-color::after,
+.swatch-element
+  input[type="radio"]:checked
+  + .tooltip
+  ~ .swatch-variant-image::after {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Responsive Swatch Group */
+@media screen and (max-width: 600px) {
+  .swatch-group {
+    gap: 0.8rem;
+  }
+
+  .swatch-variant-color,
+  .swatch-variant-image {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+}
+
+/* Variant Model Wrapper */
+.varient-model-wrapper {
+  margin: 1.5rem 0;
+}
+
+.varient-class {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Loading State */
+.swatch-element.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Error State */
+.swatch-element.error {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.swatch-element.error label {
+  cursor: not-allowed;
+}
+
+/* Accessibility */
+.swatch-element input[type="radio"]:focus + .tooltip ~ label {
+  outline: 2px solid var(--color-base-accent-1);
+  outline-offset: 2px;
+}
+
+.swatch-element label:focus-visible {
+  outline: 2px solid var(--color-base-accent-1);
+  outline-offset: 2px;
+}
