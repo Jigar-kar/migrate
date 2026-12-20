@@ -1,100 +1,17 @@
-<link rel="stylesheet" href="{{ 'component-card.css' | asset_url }}" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="{{ 'component-price.css' | asset_url }}" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="{{ 'section-product-recommendations.css' | asset_url }}" media="print" onload="this.media='all'">
-
-<noscript>{{ 'component-card.css' | asset_url | stylesheet_tag }}</noscript>
-<noscript>{{ 'component-price.css' | asset_url | stylesheet_tag }}</noscript>
-<noscript>{{ 'section-product-recommendations.css' | asset_url | stylesheet_tag }}</noscript>
-  <link rel="stylesheet" href="{{ 'quick-add.css' | asset_url }}" media="print" onload="this.media='all'">
-  <script src="{{ 'quick-add.js' | asset_url }}" defer="defer"></script>
-  <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
-{%- style -%}
-  .section-{{ section.id }}-padding {
-    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
-    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
-
-  }
-
-  @media screen and (min-width: 750px) {
-    .section-{{ section.id }}-padding {
-      padding-top: {{ section.settings.padding_top }}px;
-      padding-bottom: {{ section.settings.padding_bottom }}px;
-    }
-  }
-{%- endstyle -%}
-
-<div class="color-{{ section.settings.color_scheme }} gradient ">
-  <product-recommendations class="product-recommendations" data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit={{ section.settings.products_to_show }}">
-<div class="{% if section.settings.page_full_width %} page-full-width {% else %} page-width {% endif %} {% if section.settings.page_full_width_spacing %} page-full-width_spacing {% endif %} section-{{ section.id }}-padding isolate">
- <div class="row">  
-    {% if recommendations.performed and recommendations.products_count > 0 %}
-      <h2 class="product-recommendations__heading {{ section.settings.heading_size }}">{{ section.settings.heading | escape }}</h2>
-     <featured-swiper-slider class="{% if section.settings.full_width %} slider-component-full-width{% endif %} page-width{% if section.settings.full_width == false %} page-width-desktop{% endif %}">
-      <div data-slider-options='{"loop": "1","desktop": "4", "laptop": "3", "tablet": "3","mobile": "1","auto_play": "0"}'>
-      <div class="swiper" data-swiper-slider>
-      <div class="swiper-wrapper">
-        {% for recommendation in recommendations.products %}
-          <div class="swiper-slide">
-            {% render 'card-product',
-              card_product: recommendation,
-              media_aspect_ratio: section.settings.image_ratio,
-              show_secondary_image: section.settings.show_secondary_image,
-              show_vendor: section.settings.show_vendor,
-              show_rating: section.settings.show_rating,
-              lazy_load: lazy_load,
-              show_quick_add: section.settings.enable_quickadd,
-              section_id: section.id
-            %}
-          </div>
-        {% endfor %}
-      </div>
-        <div class="swiper-button-next"><span></span></div>
-        <div class="swiper-button-prev"><span></span></div>
-      </div>
-      </div>
-       </featured-swiper-slider>
-    {% endif %}
-  </product-recommendations>
-</div>
-  </div>
-</div>
+<product-recommendations class="jewel-related" data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&amp;product_id={{ product.id }}&amp;limit={{ section.settings.products_to_show }}&amp;intent=related">
+{% assign related = recommendations.products %}
+{% if recommendations.performed == false or recommendations.products_count == 0 %}
+{% assign related = product.collections.first.products %}
+{% endif %}
+{% capture cards %}{% assign count = 0 %}{% for item in related %}{% if item.id != product.id and item.available %}<article class="jewel-related-card"><a href="{{ item.url }}">{% if item.featured_image %}{{ item.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', widths: '180, 360, 540, 700', sizes: '(max-width: 749px) 45vw, 25vw' }}{% endif %}<h3>{{ item.title | escape }}</h3><p>{{ item.price | money }} {% if item.compare_at_price > item.price %}<s>{{ item.compare_at_price | money }}</s>{% endif %}</p><span class="related-cta">View product →</span></a></article>{% assign count = count | plus: 1 %}{% if count >= section.settings.products_to_show %}{% break %}{% endif %}{% endif %}{% endfor %}{% endcapture %}
+{% if count > 0 %}<div class="jewel-related-inner"><p class="related-kicker">THE JEWELLERY EDIT</p><h2>{{ section.settings.heading | escape }}</h2><div class="jewel-related-grid">{{ cards }}</div></div>{% endif %}
+</product-recommendations>
+{% style %}
+.jewel-related{display:block;background:#faf7f2;color:#591d32}.jewel-related-inner{max-width:1320px;margin:auto;padding:clamp(32px,6vw,80px) 20px}.jewel-related h2{font:400 clamp(28px,4vw,46px)/1.15 Georgia,serif;text-align:center;color:inherit;margin:8px 0 28px}.related-kicker{text-align:center;letter-spacing:.18em;font-size:11px}.jewel-related-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.jewel-related-card a{display:block;color:inherit;text-decoration:none}.jewel-related-card img{width:100%;aspect-ratio:1;object-fit:contain;background:white;border-radius:6px;transition:transform .25s}.jewel-related-card a:hover img{transform:scale(1.02)}.jewel-related-card h3{font-size:15px;font-weight:500;color:inherit;margin:12px 0 6px}.jewel-related-card p{font-size:14px;margin:0 0 8px}.jewel-related-card s{color:#69534f;font-size:12px}.related-cta{font-size:12px;text-decoration:underline;text-underline-offset:4px}@media(max-width:749px){.jewel-related-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}@media(prefers-reduced-motion:reduce){.jewel-related-card img{transition:none}}
+{% endstyle %}
 {% javascript %}
-  class ProductRecommendations extends HTMLElement {
-    constructor() {
-      super();
-
-      const handleIntersection = (entries, observer) => {
-        if (!entries[0].isIntersecting) return;
-        observer.unobserve(this);
-
-        fetch(this.dataset.url)
-          .then(response => response.text())
-          .then(text => {
-            const html = document.createElement('div');
-            html.innerHTML = text;
-            const recommendations = html.querySelector('product-recommendations');
-
-            if (recommendations && recommendations.innerHTML.trim().length) {
-              this.innerHTML = recommendations.innerHTML;
-              $('.loading-image').removeClass('loading-image').addClass('loaded-image');
-            }
-
-            if (html.querySelector('.grid__item')) {
-              this.classList.add('product-recommendations--loaded');
-            }
-          })
-          .catch(e => {
-            console.error(e);
-          });
-      }
-
-      new IntersectionObserver(handleIntersection.bind(this), {rootMargin: '0px 0px 200px 0px'}).observe(this);
-    }
-  }
-
-  customElements.define('product-recommendations', ProductRecommendations);
+if (!customElements.get('product-recommendations')) { customElements.define('product-recommendations', class extends HTMLElement { connectedCallback(){if(this.dataset.loaded)return;this.dataset.loaded='true';const load=()=>fetch(this.dataset.url).then(r=>{if(!r.ok)throw Error('Recommendations unavailable');return r.text()}).then(t=>{const doc=new DOMParser().parseFromString(t,'text/html');const next=doc.querySelector('product-recommendations');if(next&&next.querySelector('.jewel-related-card'))this.innerHTML=next.innerHTML;}).catch(()=>{});if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();load();}},{rootMargin:'300px'});observer.observe(this);}else load();} }); }
 {% endjavascript %}
-
 {% schema %}
 {
   "name": "t:sections.product-recommendations.name",
