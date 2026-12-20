@@ -72,6 +72,7 @@
   
 {%- endstyle -%}
 
+{% if request.page_type != 'index' or section.settings.collection.products_count > 0 or request.design_mode %}
 {%- liquid
   assign products_to_display = section.settings.collection.all_products_count
 
@@ -237,6 +238,7 @@
   </div>
 </div>
 </div>
+{% endif %}
 {% schema %}
 {
   "name": "t:sections.featured-collection.name",
