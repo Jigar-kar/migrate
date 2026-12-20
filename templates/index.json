@@ -1,1 +1,1086 @@
-{"sections":{"bf059b5f-860d-4006-9cd7-fc4b068e7cc7":{"type":"slideshow","blocks":{"template--18572285182250__bf059b5f-860d-4006-9cd7-fc4b068e7cc7-1682405944fb8f83cd-0":{"type":"slide","settings":{"image":"shopify:\/\/shop_images\/Tritiya_Slider_1.png","mobile_image":"shopify:\/\/shop_images\/mobile-slider-1.jpg","heading":"Fabulous Daily Wear Jewellery","heading_size":"h1","subheading":"","text":"Ornare quam viverra orci sagittis eu volutpat odio facilisis mauris. Tortor id aliquet lectus proin nibh nisl condimentum id venenatis.","button_label":"Shop Now","link":"shopify:\/\/collections\/bangles","button_style_secondary":false,"box_align":"middle-left","show_text_box":false,"text_alignment":"left","image_overlay_opacity":0,"color_scheme":"transparent","text_alignment_mobile":"center"}},"template--18572285182250__bf059b5f-860d-4006-9cd7-fc4b068e7cc7-1682405944fb8f83cd-1":{"type":"slide","settings":{"image":"shopify:\/\/shop_images\/Tritiya_Slider_2.png","mobile_image":"shopify:\/\/shop_images\/mobile-slider-2.jpg","heading":"Fashionable New Design Jewels","heading_size":"h1","subheading":"","text":"At tempor commodo ullamcorper a. Pellentesque pulvinar pellentesque habitant morbi. Sed euismod nisi mollis aliquam ut.","button_label":"Shop Now","link":"shopify:\/\/collections\/bangles","button_style_secondary":false,"box_align":"middle-left","show_text_box":false,"text_alignment":"left","image_overlay_opacity":0,"color_scheme":"background-1","text_alignment_mobile":"center"}},"51adc0ca-8f85-411c-99b9-284b1451e137":{"type":"slide","settings":{"image":"shopify:\/\/shop_images\/Tritiya_Slider_3.png","mobile_image":"shopify:\/\/shop_images\/mobile-slider-3.jpg","heading":"A Perfect Gift For Your Loved One","heading_size":"h1","subheading":"","text":"Consectetur a erat nam at lectus urna. Cursus in hac habitasse platea dictumst quisque. Vestibulum rhoncus est pellentesque elit ullamcorper.","button_label":"Shop Now","link":"shopify:\/\/collections\/trending-jewelry","button_style_secondary":false,"box_align":"middle-left","show_text_box":true,"text_alignment":"left","image_overlay_opacity":0,"color_scheme":"transparent","text_alignment_mobile":"center"}}},"block_order":["template--18572285182250__bf059b5f-860d-4006-9cd7-fc4b068e7cc7-1682405944fb8f83cd-0","template--18572285182250__bf059b5f-860d-4006-9cd7-fc4b068e7cc7-1682405944fb8f83cd-1","51adc0ca-8f85-411c-99b9-284b1451e137"],"settings":{"page_full_width":true,"page_full_width_spacing":false,"slide_height":"adapt_image","swiper_pagination":false,"swiper_navigation":true,"auto_play":0,"slider_effect":"fade","animate_image":"shopify:\/\/shop_images\/heading_animate_2.png","show_text_below":false,"custom_class_name":""},"disabled":true},"23e21bf2-14f3-498e-a9b6-ffec527051e4":{"type":"grid-banner-with-product","blocks":{"2bb5f975-41af-4522-8759-0f5bcbf1edeb":{"type":"text","settings":{"grid_product":"copper-bangle","show_vendor":false,"block_image":"shopify:\/\/shop_images\/product_grid.jpg","show_content":true,"block_title":"Extraordinary Designs","enable_title_link":true,"block_sub_title":"New Design","block_description":"Mauris rhoncus aenean vel elit scelerisque. Eu ultrices vitae auctor eu augue ut lectus. Aliquet risus feugiat in ante metus dictum at.","additional_description":"Best Gift For Your Loved One   ","block_button_text":"Shop Now","block_button_link":"shopify:\/\/collections\/best-sales","block_signature_image":"shopify:\/\/shop_images\/heading_animate.png","desktop_content_alignment":"left","sub_main_heading":"","reverse_column":true}}},"block_order":["2bb5f975-41af-4522-8759-0f5bcbf1edeb"],"settings":{"page_full_width":true,"page_full_width_spacing":true,"bg_image_check":false,"title":"","heading_size":"h1","sub_heading":"","description":"","button_label":"","button_link":"","button_style_secondary":false,"column_alignment":"left","background_style":"none","banner_style":"list","grid-column":"1","image_ratio":"adapt","color_scheme":"transparent","padding_top":148,"padding_bottom":148,"custom_class_name":""},"disabled":true},"67939cbb-4c4c-43c6-af7d-2a64a8e124c6":{"type":"grid-banner","blocks":{"7ed34d5d-f429-4906-b907-1137bd3b8e80":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/grid-1.png","show_content":true,"block_title":"Bridal Jewellery","enable_title_link":false,"block_sub_title":"Tradional","block_description":"","block_button_text":"Shop Now","block_button_link":"shopify:\/\/collections\/trending-jewelry","desktop_content_alignment":"left","reverse_column":false}},"8fde4ea2-1db8-4afd-a427-c84593c6798b":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/grid_2.png","show_content":true,"block_title":"Antique Jewellery","enable_title_link":false,"block_sub_title":"Trending","block_description":"","block_button_text":"Shop Now","block_button_link":"shopify:\/\/collections\/bangles","desktop_content_alignment":"left","reverse_column":false}},"4beb1176-3734-42af-a918-3365bfff200d":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/grid-3.png","show_content":true,"block_title":"Fashion Jewellery","enable_title_link":false,"block_sub_title":"Modern","block_description":"","block_button_text":"Shop Now","block_button_link":"shopify:\/\/collections\/wedding-rings","desktop_content_alignment":"left","reverse_column":false}}},"block_order":["7ed34d5d-f429-4906-b907-1137bd3b8e80","8fde4ea2-1db8-4afd-a427-c84593c6798b","4beb1176-3734-42af-a918-3365bfff200d"],"settings":{"page_full_width":true,"page_full_width_spacing":true,"title":"","heading_size":"h1","sub_heading":"","description":"","button_label":"Button label","button_link":"","button_style_secondary":false,"column_alignment":"left","background_style":"none","banner_style":"overlay","grid-column":"3","column_gap":"20","overlay_height":300,"overlay_height_laptop":300,"overlay_height_tab":300,"overlay_height_mobile":300,"color_scheme":"background-1","padding_top":0,"padding_bottom":0,"custom_class_name":"custom-home-grid-1","swiper_enable":false,"desktop_column":4,"tablet_column":3,"mobile_column":1,"centered_slide":false,"swiper_pagination":false,"swiper_navigation":false,"auto_play":0},"disabled":true},"21d5ae20-aaad-4b2c-8c22-df33db267231":{"type":"grid-banner","blocks":{"3415ee57-8a6a-4167-b7f4-dec7642030b9":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/grid2_-1.png","show_content":true,"block_title":"<span> Get 20% Flat Offer<\/span> on Earrings","enable_title_link":true,"block_sub_title":"Big Deal","block_description":"","block_button_text":"Shop Now","block_button_link":"shopify:\/\/collections","desktop_content_alignment":"left","reverse_column":false}},"daf19794-1e1b-437f-8cd5-75cca7d6c81c":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/Group_129625.png","show_content":true,"block_title":"Well Designed Pendant","enable_title_link":true,"block_sub_title":"","block_description":"Nascetur ridiculus mus mauris vitae","block_button_text":"Shop Now","block_button_link":"shopify:\/\/collections","desktop_content_alignment":"left","reverse_column":false}}},"block_order":["3415ee57-8a6a-4167-b7f4-dec7642030b9","daf19794-1e1b-437f-8cd5-75cca7d6c81c"],"settings":{"page_full_width":true,"page_full_width_spacing":true,"title":"","heading_size":"h1","sub_heading":"","description":"","button_label":"","button_link":"","button_style_secondary":false,"column_alignment":"left","background_style":"none","banner_style":"overlay","grid-column":"2","column_gap":"20","overlay_height":400,"overlay_height_laptop":400,"overlay_height_tab":400,"overlay_height_mobile":400,"color_scheme":"background-1","padding_top":20,"padding_bottom":20,"custom_class_name":"custom-home-grid-2","swiper_enable":false,"desktop_column":4,"tablet_column":3,"mobile_column":1,"centered_slide":false,"swiper_pagination":false,"swiper_navigation":false,"auto_play":0},"disabled":true},"faddb842-1d55-492d-8dfe-24b699b3d5a2":{"type":"product-tab","blocks":{"d8b5c6cc-d061-48ba-aec5-5db466b5bf11":{"type":"tab","settings":{"collection":"bangles","title":"Earrings"}},"25c1e805-aaae-416a-8cf2-284737e8be70":{"type":"tab","settings":{"collection":"trending-jewelry","title":"Bracelets"}},"4c19c44d-6d06-4c57-9602-131a8f7ceaa7":{"type":"tab","settings":{"collection":"bangles","title":"Rings"}},"2f4a94ef-e9de-418a-bebb-2248c5b67917":{"type":"tab","settings":{"collection":"wedding-rings","title":"Necklaces"}}},"block_order":["d8b5c6cc-d061-48ba-aec5-5db466b5bf11","25c1e805-aaae-416a-8cf2-284737e8be70","4c19c44d-6d06-4c57-9602-131a8f7ceaa7","2f4a94ef-e9de-418a-bebb-2248c5b67917"],"settings":{"page_full_width":true,"page_full_width_spacing":true,"title":"New Arrival Jewels","heading_size":"h1","text":"","description":"Libero enim sed faucibus turpis in. Non nisi est sit amet facilisis magna etiam. Venenatis tellus in.","column_alignment":"center","button_label":"","button_link":"","color_scheme":"transparent","products_to_show":12,"products_per_row":4,"enable_slider":true,"enable_dotts":false,"enable_arrows":true,"enable_tab_title":true,"enable_tab_count":false,"enable_collection_icon":true,"show_view_all":false,"image_ratio":"adapt","show_secondary_image":true,"add_image_padding":true,"show_vendor":false,"layout":"none","image_block_heading":"Main Heading","image_block_sub_heading":"Sub Heading","image_block_description":"","image_block_button_text":"View More","image_block_button_link":"","image_block_horizontal_position":"left","image_block_vertical_position":"vertical_top","padding_top":100,"padding_bottom":55,"custom_class_name":"custom-home-product-1"},"disabled":true},"219c3b0d-5439-4844-9276-e43a59742a5e":{"type":"grid-banner-with-product","blocks":{"2f58b43e-8fc9-4edb-a7f8-4ab5e880de34":{"type":"video","settings":{"anime_img":"shopify:\/\/shop_images\/animate_image.png","show_vendor":false,"block_image":"shopify:\/\/shop_images\/video_pop_up.png","enable_video":true,"video_url":"https:\/\/youtu.be\/dntyqXZLk3g","show_content":true,"block_title":"Mind-Blowingly <br> Beautiful Design Rings","enable_title_link":false,"block_sub_title":"","block_description":"Turpis nunc eget lorem dolor sed viverra ipsum nunc. Non enim praesent elementum facilisis leo. Netus et malesuada fames ac turpis egestas integer eget.","additional_description":"Wedding Rigns . Engagement Rings","block_button_text":"Shop Now","block_button_link":"shopify:\/\/collections","desktop_content_alignment":"left","sub_main_heading":"","reverse_column":false}}},"block_order":["2f58b43e-8fc9-4edb-a7f8-4ab5e880de34"],"settings":{"page_full_width":true,"page_full_width_spacing":false,"bg_image_check":true,"bg_image":"shopify:\/\/shop_images\/product_grid.png","title":"","heading_size":"h1","sub_heading":"","description":"","button_label":"Button label","button_link":"","button_style_secondary":false,"column_alignment":"left","background_style":"primary","banner_style":"list","grid-column":"1","image_ratio":"adapt","color_scheme":"background-1","padding_top":0,"padding_bottom":0,"custom_class_name":"custom-video-grid"},"disabled":true},"26e74c58-ef1f-4f47-bfc2-c812326d2174":{"type":"featured-collection","settings":{"page_full_width":false,"page_full_width_spacing":false,"title":"Trending jewellery","heading_size":"h1","sub_heading":"","description":"","button_label":"","button_link":"","button_style_secondary":false,"column_alignment":"center","collection":"trending-jewelry","products_to_show":4,"columns_desktop":4,"show_view_all":true,"view_all_style":"solid","color_scheme":"background-1","image_ratio":"adapt","show_secondary_image":true,"show_vendor":false,"show_new_tag":false,"show_rating":false,"padding_top":48,"padding_bottom":32,"custom_class_name":"","swiper_enable":false,"desktop_column":4,"laptop_column":4,"tablet_column":3,"mobile_column":1,"centered_slide":false,"swiper_pagination":false,"swiper_navigation":false,"auto_play":0,"swipe_on_mobile":false,"arrow_on_mobile":false,"columns_mobile":"2"}},"a8ee0ba8-ca46-4373-bcb4-8cc123b9a10a":{"type":"featured-collection","settings":{"page_full_width":false,"page_full_width_spacing":false,"title":"The bangle edit","heading_size":"h1","sub_heading":"","description":"","button_label":"","button_link":"shopify:\/\/collections","button_style_secondary":false,"column_alignment":"center","collection":"bangles","products_to_show":4,"columns_desktop":4,"show_view_all":true,"view_all_style":"solid","color_scheme":"background-1","image_ratio":"adapt","show_secondary_image":false,"show_vendor":false,"show_new_tag":false,"show_rating":false,"padding_top":48,"padding_bottom":32,"custom_class_name":"","swiper_enable":false,"desktop_column":3,"laptop_column":3,"tablet_column":3,"mobile_column":1,"centered_slide":true,"swiper_pagination":false,"swiper_navigation":true,"auto_play":0,"swipe_on_mobile":false,"arrow_on_mobile":true,"columns_mobile":"2"}},"3c69ebd0-670d-4776-83da-299222d9d5e0":{"type":"support-block","blocks":{"template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-0":{"type":"column","settings":{"image":"shopify:\/\/shop_images\/Group_41.svg","icon_class":"","title":"Free Delivery","text":"<p>Free Shipping Across Country <\/p>","link_label":"","link":""}},"template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-1":{"type":"column","settings":{"image":"shopify:\/\/shop_images\/Group_39.svg","icon_class":"","title":"24x7 Support","text":"<p>24 Hour Online Customer Support <\/p>","link_label":"","link":""}},"template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-2":{"type":"column","settings":{"image":"shopify:\/\/shop_images\/Group_37.svg","icon_class":"","title":"Easy Returns","text":"<p>Easily Return Within A Week Based On Return Policy<\/p>","link_label":"","link":""}},"54ea6394-be16-444f-b447-ae253eecba58":{"type":"column","settings":{"image":"shopify:\/\/shop_images\/Group_38.svg","icon_class":"","title":"Payment Security","text":"<p>We Provide 100% Payment Security<\/p>","link_label":"","link":""}}},"block_order":["template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-0","template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-1","template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-2","54ea6394-be16-444f-b447-ae253eecba58"],"settings":{"page_full_width":true,"page_full_width_spacing":true,"title":"","heading_size":"h1","sub_heading":"","description":"","button_label":"","button_link":"","button_style_secondary":false,"column_alignment":"left","columns_desktop":4,"background_style":"primary","color_scheme":"background-2","block_style":"list__item","block_column_alignment":"left","icon_outer_size":"100","icon_size":"55","image_radius":"50%","block_color_scheme":"background-1","vertical_position":"veritcal_center","padding_top":120,"padding_bottom":120,"swiper_enable":false,"desktop_column":4,"tablet_column":3,"mobile_column":1,"swiper_pagination":false,"swiper_navigation":false,"auto_play":0,"swipe_on_mobile":false,"arrow_on_mobile":false,"columns_mobile":"1","custom_class_name":""},"disabled":true},"89bfc9c8-b67f-44a0-8f31-74e83e0ab994":{"type":"testimonials","blocks":{"template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-0":{"type":"text","settings":{"image":"shopify:\/\/shop_images\/AdobeStock_356686891_2x_68da6dc9-bdf3-4f2c-8544-383bd9c76f06.jpg","author":"Kuttan Dev","job_title":"General Manager","quote":"<p>Pulvinar etiam non quam lacus suspendisse faucibus interdum posuere. Dui sapien eget mi proin sed libero enim sed faucibus. Metus aliquam eleifend mi in nulla. Aliquet bibendum enim facilisis gravida. Lacus vestibulum sed arcu non odio. Rhoncus est pellentesque elit ullamcorper dignissim cras tincidunt lobortis. Fermentum leo vel orci porta non pulvinar.<\/p>","star":"3","link_label":"","link":""}},"template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-1":{"type":"text","settings":{"image":"shopify:\/\/shop_images\/AdobeStock_260036118_2x_32bbae6a-8502-44ad-bfcf-2d1139e5a05d.jpg","author":"Kuttan Dev","job_title":"General Manager","quote":"<p>Duis ultricies lacus sed turpis tincidunt id aliquet risus. Cras semper auctor neque vitae tempus quam. Lectus arcu bibendum at varius vel. Convallis aenean et tortor at risus viverra adipiscing. Aliquam sem fringilla ut morbi tincidunt augue interdum. Dictumst quisque sagittis purus sit. Sed cras ornare arcu dui. Tellus in hac habitasse platea dictumst. <\/p>","star":"3","link_label":"","link":""}},"template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-2":{"type":"text","settings":{"image":"shopify:\/\/shop_images\/AdobeStock_242824577_2x_e4c55ec5-ac3d-4137-89e2-6f15b84bc615.jpg","author":"Kuttan Dev","job_title":"General Manager","quote":"<p>Nec tincidunt praesent semper feugiat. Viverra mauris in aliquam sem fringilla ut morbi. Imperdiet massa tincidunt nunc pulvinar sapien et ligula ullamcorper. Lorem donec massa sapien faucibus et. Leo urna molestie at elementum eu facilisis sed odio morbi. Magna fringilla urna porttitor rhoncus dolor purus. Nisl nisi scelerisque eu ultrices vitae auctor eu.<\/p>","star":"3","link_label":"","link":""}},"d7a3412e-3b68-42e9-a2ae-b4051d108949":{"type":"text","settings":{"image":"shopify:\/\/shop_images\/home-testimonial-1.jpg","author":"Julia Dev","job_title":"General Manager","quote":"<p>Purus viverra accumsan in nisl nisi scelerisque eu ultrices. Massa id neque aliquam vestibulum morbi blandit cursus. Risus at ultrices mi tempus imperdiet nulla malesuada pellentesque. Gravida dictum fusce ut placerat orci. Ultrices neque ornare aenean euismod elementum nisi. Diam maecenas ultricies mi eget mauris pharetra et ultrices.<\/p>","star":"3","link_label":"","link":""}},"47834632-9635-4241-970e-9452551f6daf":{"type":"text","settings":{"image":"shopify:\/\/shop_images\/AdobeStock_260036118_2x_32bbae6a-8502-44ad-bfcf-2d1139e5a05d.jpg","author":"Kuttan Dev","job_title":"General Manager","quote":"<p>Duis at consectetur lorem donec. Semper quis lectus nulla at volutpat diam ut venenatis. Pellentesque massa placerat duis ultricies lacus sed turpis. Duis ut diam quam nulla porttitor massa id neque aliquam. Turpis nunc eget lorem dolor. Ac tortor dignissim convallis aenean et. Nisi lacus sed viverra tellus in. Mi quis hendrerit dolor magna eget est.<\/p>","star":"3","link_label":"","link":""}},"cf250e3f-b1d1-4170-a1b3-1f4713785744":{"type":"text","settings":{"image":"shopify:\/\/shop_images\/AdobeStock_242824577_2x_e4c55ec5-ac3d-4137-89e2-6f15b84bc615.jpg","author":"Kuttan Dev","job_title":"General Manager","quote":"<p>Semper eget duis at tellus at urna condimentum. Diam quis enim lobortis scelerisque fermentum dui faucibus in ornare. Ipsum dolor sit amet consectetur adipiscing elit duis tristique sollicitudin. Maecenas sed enim ut sem viverra aliquet eget sit amet. Integer quis auctor elit sed vulputate mi sit amet Odio tempor Purus.<\/p>","star":"3","link_label":"","link":""}}},"block_order":["template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-0","template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-1","template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-2","d7a3412e-3b68-42e9-a2ae-b4051d108949","47834632-9635-4241-970e-9452551f6daf","cf250e3f-b1d1-4170-a1b3-1f4713785744"],"settings":{"page_full_width":true,"page_full_width_spacing":true,"title":"Our Happy Customer Thoughts","heading_size":"h1","sub_heading":"","description":"Accumsan sit amet nulla facilisi. Blandit cursus risus at ultrices mi. Ac tortor vitae purus faucibus ornare suspendisse sed nisi. Lacus vestibulum sed arcu non.","button_label":"","button_link":"","button_style_secondary":false,"column_alignment":"center","color_scheme":"background-1","testimonial_text_alignment":"left","padding_top":100,"padding_bottom":100,"custom_class_name":"","desktop_column":3,"laptop_column":2,"tablet_column":1,"mobile_column":1,"centered_slide":false,"swiper_pagination":true,"swiper_navigation":false,"auto_play":0},"disabled":true},"57a0c164-1f0f-431f-9a00-facd80ae8b22":{"type":"newsletter","blocks":{"template--19096903942466__57a0c164-1f0f-431f-9a00-facd80ae8b22-1684475637d22a5c73-0":{"type":"heading","settings":{"heading":"New pieces and offers in your inbox","heading_size":"h1"}},"template--19096903942466__57a0c164-1f0f-431f-9a00-facd80ae8b22-1684475637d22a5c73-2":{"type":"email_form","settings":{}}},"block_order":["template--19096903942466__57a0c164-1f0f-431f-9a00-facd80ae8b22-1684475637d22a5c73-0","template--19096903942466__57a0c164-1f0f-431f-9a00-facd80ae8b22-1684475637d22a5c73-2"],"settings":{"color_scheme":"background-1","full_width":false,"newletter_icon":"shopify:\/\/shop_images\/newsletter.png","padding_top":100,"padding_bottom":100,"custom_class_name":""}},"850f7da6-00ea-428b-839b-78ee33a5960b":{"type":"instagram-gallery","blocks":{"85fc572c-6d1c-457c-9607-f29462b9a20b":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/insta-1.jpg","show_content":true,"icon_class":true,"block_sub_title":"","block_description":"","block_button_label":"","block_button_link":"shopify:\/\/collections","desktop_content_alignment":"center"}},"8480f711-4e2b-492e-aa61-b8f77d299223":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/insta-3.jpg","show_content":true,"icon_class":true,"block_sub_title":"","block_description":"","block_button_label":"","block_button_link":"shopify:\/\/collections","desktop_content_alignment":"center"}},"033c4e8f-a366-4c80-86cc-dbad90f34bff":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/insta-4.jpg","show_content":true,"icon_class":true,"block_sub_title":"","block_description":"","block_button_label":"","block_button_link":"shopify:\/\/collections","desktop_content_alignment":"center"}},"973cd0cf-c2d2-48ec-aa0a-1a4227da9618":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/insta-5.jpg","show_content":true,"icon_class":true,"block_sub_title":"","block_description":"","block_button_label":"","block_button_link":"shopify:\/\/collections","desktop_content_alignment":"center"}},"7e507ac7-f695-47e1-88a0-90065f29cf95":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/insta-6.jpg","show_content":true,"icon_class":true,"block_sub_title":"","block_description":"","block_button_label":"","block_button_link":"shopify:\/\/collections","desktop_content_alignment":"center"}},"e247a2d1-d446-42c1-824f-89dfd7ffaa9f":{"type":"text","settings":{"block_image":"shopify:\/\/shop_images\/AdobeStock_220779333_2x_e620ac80-254f-477d-89fc-0604990b0535.png","show_content":true,"icon_class":true,"block_sub_title":"","block_description":"","block_button_label":"","block_button_link":"shopify:\/\/collections","desktop_content_alignment":"center"}}},"block_order":["85fc572c-6d1c-457c-9607-f29462b9a20b","8480f711-4e2b-492e-aa61-b8f77d299223","033c4e8f-a366-4c80-86cc-dbad90f34bff","973cd0cf-c2d2-48ec-aa0a-1a4227da9618","7e507ac7-f695-47e1-88a0-90065f29cf95","e247a2d1-d446-42c1-824f-89dfd7ffaa9f"],"settings":{"page_full_width":true,"page_full_width_spacing":true,"title":"@tritiya_Jewel","heading_size":"h1","sub_heading":"","description":"","column_alignment":"center","button_label":"Button label","button_link":"","color_scheme":"background-1","padding_top":100,"padding_bottom":0,"swiper_enable":true,"desktop_column":6,"tablet_column":3,"mobile_column":1,"centered_slide":false,"swiper_pagination":false,"swiper_navigation":false,"auto_play":0,"swipe_on_mobile":false,"arrow_on_mobile":false,"columns_mobile":"1","custom_class_name":""},"disabled":true},"landing":{"type":"jewel-landing","settings":{"image":"shopify:\/\/shop_images\/mobile-slider-1.jpg","collection":"trending-jewelry"},"blocks":{"link0":{"type":"link","settings":{"collection":"trending-jewelry","label":"Trending"}},"link1":{"type":"link","settings":{"collection":"bangles","label":"Bangles"}},"link2":{"type":"link","settings":{"collection":"wedding-rings","label":"Wedding rings"}}},"block_order":["link0","link1","link2"]}},"order":["landing","bf059b5f-860d-4006-9cd7-fc4b068e7cc7","23e21bf2-14f3-498e-a9b6-ffec527051e4","67939cbb-4c4c-43c6-af7d-2a64a8e124c6","21d5ae20-aaad-4b2c-8c22-df33db267231","faddb842-1d55-492d-8dfe-24b699b3d5a2","219c3b0d-5439-4844-9276-e43a59742a5e","26e74c58-ef1f-4f47-bfc2-c812326d2174","a8ee0ba8-ca46-4373-bcb4-8cc123b9a10a","3c69ebd0-670d-4776-83da-299222d9d5e0","89bfc9c8-b67f-44a0-8f31-74e83e0ab994","57a0c164-1f0f-431f-9a00-facd80ae8b22","850f7da6-00ea-428b-839b-78ee33a5960b"]}
+{
+  "sections": {
+    "bf059b5f-860d-4006-9cd7-fc4b068e7cc7": {
+      "type": "slideshow",
+      "blocks": {
+        "template--18572285182250__bf059b5f-860d-4006-9cd7-fc4b068e7cc7-1682405944fb8f83cd-0": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Tritiya_Slider_1.png",
+            "mobile_image": "shopify://shop_images/mobile-slider-1.jpg",
+            "heading": "Fabulous Daily Wear Jewellery",
+            "heading_size": "h1",
+            "subheading": "",
+            "text": "Ornare quam viverra orci sagittis eu volutpat odio facilisis mauris. Tortor id aliquet lectus proin nibh nisl condimentum id venenatis.",
+            "button_label": "Shop Now",
+            "link": "shopify://collections/bangles",
+            "button_style_secondary": false,
+            "box_align": "middle-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "transparent",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "template--18572285182250__bf059b5f-860d-4006-9cd7-fc4b068e7cc7-1682405944fb8f83cd-1": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Tritiya_Slider_2.png",
+            "mobile_image": "shopify://shop_images/mobile-slider-2.jpg",
+            "heading": "Fashionable New Design Jewels",
+            "heading_size": "h1",
+            "subheading": "",
+            "text": "At tempor commodo ullamcorper a. Pellentesque pulvinar pellentesque habitant morbi. Sed euismod nisi mollis aliquam ut.",
+            "button_label": "Shop Now",
+            "link": "shopify://collections/bangles",
+            "button_style_secondary": false,
+            "box_align": "middle-left",
+            "show_text_box": false,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "51adc0ca-8f85-411c-99b9-284b1451e137": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Tritiya_Slider_3.png",
+            "mobile_image": "shopify://shop_images/mobile-slider-3.jpg",
+            "heading": "A Perfect Gift For Your Loved One",
+            "heading_size": "h1",
+            "subheading": "",
+            "text": "Consectetur a erat nam at lectus urna. Cursus in hac habitasse platea dictumst quisque. Vestibulum rhoncus est pellentesque elit ullamcorper.",
+            "button_label": "Shop Now",
+            "link": "shopify://collections/trending-jewelry",
+            "button_style_secondary": false,
+            "box_align": "middle-left",
+            "show_text_box": true,
+            "text_alignment": "left",
+            "image_overlay_opacity": 0,
+            "color_scheme": "transparent",
+            "text_alignment_mobile": "center"
+          }
+        }
+      },
+      "block_order": [
+        "template--18572285182250__bf059b5f-860d-4006-9cd7-fc4b068e7cc7-1682405944fb8f83cd-0",
+        "template--18572285182250__bf059b5f-860d-4006-9cd7-fc4b068e7cc7-1682405944fb8f83cd-1",
+        "51adc0ca-8f85-411c-99b9-284b1451e137"
+      ],
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": false,
+        "slide_height": "adapt_image",
+        "swiper_pagination": false,
+        "swiper_navigation": true,
+        "auto_play": 0,
+        "slider_effect": "fade",
+        "animate_image": "shopify://shop_images/heading_animate_2.png",
+        "show_text_below": false,
+        "custom_class_name": ""
+      },
+      "disabled": true
+    },
+    "23e21bf2-14f3-498e-a9b6-ffec527051e4": {
+      "type": "grid-banner-with-product",
+      "blocks": {
+        "2bb5f975-41af-4522-8759-0f5bcbf1edeb": {
+          "type": "text",
+          "settings": {
+            "grid_product": "copper-bangle",
+            "show_vendor": false,
+            "block_image": "shopify://shop_images/product_grid.jpg",
+            "show_content": true,
+            "block_title": "Extraordinary Designs",
+            "enable_title_link": true,
+            "block_sub_title": "New Design",
+            "block_description": "Mauris rhoncus aenean vel elit scelerisque. Eu ultrices vitae auctor eu augue ut lectus. Aliquet risus feugiat in ante metus dictum at.",
+            "additional_description": "Best Gift For Your Loved One   ",
+            "block_button_text": "Shop Now",
+            "block_button_link": "shopify://collections/best-sales",
+            "block_signature_image": "shopify://shop_images/heading_animate.png",
+            "desktop_content_alignment": "left",
+            "sub_main_heading": "",
+            "reverse_column": true
+          }
+        }
+      },
+      "block_order": [
+        "2bb5f975-41af-4522-8759-0f5bcbf1edeb"
+      ],
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": true,
+        "bg_image_check": false,
+        "title": "",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "left",
+        "background_style": "none",
+        "banner_style": "list",
+        "grid-column": "1",
+        "image_ratio": "adapt",
+        "color_scheme": "transparent",
+        "padding_top": 148,
+        "padding_bottom": 148,
+        "custom_class_name": ""
+      },
+      "disabled": true
+    },
+    "67939cbb-4c4c-43c6-af7d-2a64a8e124c6": {
+      "type": "grid-banner",
+      "blocks": {
+        "7ed34d5d-f429-4906-b907-1137bd3b8e80": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/grid-1.png",
+            "show_content": true,
+            "block_title": "Bridal Jewellery",
+            "enable_title_link": false,
+            "block_sub_title": "Tradional",
+            "block_description": "",
+            "block_button_text": "Shop Now",
+            "block_button_link": "shopify://collections/trending-jewelry",
+            "desktop_content_alignment": "left",
+            "reverse_column": false
+          }
+        },
+        "8fde4ea2-1db8-4afd-a427-c84593c6798b": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/grid_2.png",
+            "show_content": true,
+            "block_title": "Antique Jewellery",
+            "enable_title_link": false,
+            "block_sub_title": "Trending",
+            "block_description": "",
+            "block_button_text": "Shop Now",
+            "block_button_link": "shopify://collections/bangles",
+            "desktop_content_alignment": "left",
+            "reverse_column": false
+          }
+        },
+        "4beb1176-3734-42af-a918-3365bfff200d": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/grid-3.png",
+            "show_content": true,
+            "block_title": "Fashion Jewellery",
+            "enable_title_link": false,
+            "block_sub_title": "Modern",
+            "block_description": "",
+            "block_button_text": "Shop Now",
+            "block_button_link": "shopify://collections/wedding-rings",
+            "desktop_content_alignment": "left",
+            "reverse_column": false
+          }
+        }
+      },
+      "block_order": [
+        "7ed34d5d-f429-4906-b907-1137bd3b8e80",
+        "8fde4ea2-1db8-4afd-a427-c84593c6798b",
+        "4beb1176-3734-42af-a918-3365bfff200d"
+      ],
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": true,
+        "title": "",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "Button label",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "left",
+        "background_style": "none",
+        "banner_style": "overlay",
+        "grid-column": "3",
+        "column_gap": "20",
+        "overlay_height": 300,
+        "overlay_height_laptop": 300,
+        "overlay_height_tab": 300,
+        "overlay_height_mobile": 300,
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_class_name": "custom-home-grid-1",
+        "swiper_enable": false,
+        "desktop_column": 4,
+        "tablet_column": 3,
+        "mobile_column": 1,
+        "centered_slide": false,
+        "swiper_pagination": false,
+        "swiper_navigation": false,
+        "auto_play": 0
+      },
+      "disabled": true
+    },
+    "21d5ae20-aaad-4b2c-8c22-df33db267231": {
+      "type": "grid-banner",
+      "blocks": {
+        "3415ee57-8a6a-4167-b7f4-dec7642030b9": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/grid2_-1.png",
+            "show_content": true,
+            "block_title": "<span> Get 20% Flat Offer</span> on Earrings",
+            "enable_title_link": true,
+            "block_sub_title": "Big Deal",
+            "block_description": "",
+            "block_button_text": "Shop Now",
+            "block_button_link": "shopify://collections",
+            "desktop_content_alignment": "left",
+            "reverse_column": false
+          }
+        },
+        "daf19794-1e1b-437f-8cd5-75cca7d6c81c": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/Group_129625.png",
+            "show_content": true,
+            "block_title": "Well Designed Pendant",
+            "enable_title_link": true,
+            "block_sub_title": "",
+            "block_description": "Nascetur ridiculus mus mauris vitae",
+            "block_button_text": "Shop Now",
+            "block_button_link": "shopify://collections",
+            "desktop_content_alignment": "left",
+            "reverse_column": false
+          }
+        }
+      },
+      "block_order": [
+        "3415ee57-8a6a-4167-b7f4-dec7642030b9",
+        "daf19794-1e1b-437f-8cd5-75cca7d6c81c"
+      ],
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": true,
+        "title": "",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "left",
+        "background_style": "none",
+        "banner_style": "overlay",
+        "grid-column": "2",
+        "column_gap": "20",
+        "overlay_height": 400,
+        "overlay_height_laptop": 400,
+        "overlay_height_tab": 400,
+        "overlay_height_mobile": 400,
+        "color_scheme": "background-1",
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_class_name": "custom-home-grid-2",
+        "swiper_enable": false,
+        "desktop_column": 4,
+        "tablet_column": 3,
+        "mobile_column": 1,
+        "centered_slide": false,
+        "swiper_pagination": false,
+        "swiper_navigation": false,
+        "auto_play": 0
+      },
+      "disabled": true
+    },
+    "faddb842-1d55-492d-8dfe-24b699b3d5a2": {
+      "type": "product-tab",
+      "blocks": {
+        "d8b5c6cc-d061-48ba-aec5-5db466b5bf11": {
+          "type": "tab",
+          "settings": {
+            "collection": "bangles",
+            "title": "Earrings"
+          }
+        },
+        "25c1e805-aaae-416a-8cf2-284737e8be70": {
+          "type": "tab",
+          "settings": {
+            "collection": "trending-jewelry",
+            "title": "Bracelets"
+          }
+        },
+        "4c19c44d-6d06-4c57-9602-131a8f7ceaa7": {
+          "type": "tab",
+          "settings": {
+            "collection": "bangles",
+            "title": "Rings"
+          }
+        },
+        "2f4a94ef-e9de-418a-bebb-2248c5b67917": {
+          "type": "tab",
+          "settings": {
+            "collection": "wedding-rings",
+            "title": "Necklaces"
+          }
+        }
+      },
+      "block_order": [
+        "d8b5c6cc-d061-48ba-aec5-5db466b5bf11",
+        "25c1e805-aaae-416a-8cf2-284737e8be70",
+        "4c19c44d-6d06-4c57-9602-131a8f7ceaa7",
+        "2f4a94ef-e9de-418a-bebb-2248c5b67917"
+      ],
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": true,
+        "title": "New Arrival Jewels",
+        "heading_size": "h1",
+        "text": "",
+        "description": "Libero enim sed faucibus turpis in. Non nisi est sit amet facilisis magna etiam. Venenatis tellus in.",
+        "column_alignment": "center",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "transparent",
+        "products_to_show": 12,
+        "products_per_row": 4,
+        "enable_slider": true,
+        "enable_dotts": false,
+        "enable_arrows": true,
+        "enable_tab_title": true,
+        "enable_tab_count": false,
+        "enable_collection_icon": true,
+        "show_view_all": false,
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "add_image_padding": true,
+        "show_vendor": false,
+        "layout": "none",
+        "image_block_heading": "Main Heading",
+        "image_block_sub_heading": "Sub Heading",
+        "image_block_description": "",
+        "image_block_button_text": "View More",
+        "image_block_button_link": "",
+        "image_block_horizontal_position": "left",
+        "image_block_vertical_position": "vertical_top",
+        "padding_top": 100,
+        "padding_bottom": 55,
+        "custom_class_name": "custom-home-product-1"
+      },
+      "disabled": true
+    },
+    "219c3b0d-5439-4844-9276-e43a59742a5e": {
+      "type": "grid-banner-with-product",
+      "blocks": {
+        "2f58b43e-8fc9-4edb-a7f8-4ab5e880de34": {
+          "type": "video",
+          "settings": {
+            "anime_img": "shopify://shop_images/animate_image.png",
+            "show_vendor": false,
+            "block_image": "shopify://shop_images/video_pop_up.png",
+            "enable_video": true,
+            "video_url": "https://youtu.be/dntyqXZLk3g",
+            "show_content": true,
+            "block_title": "Mind-Blowingly <br> Beautiful Design Rings",
+            "enable_title_link": false,
+            "block_sub_title": "",
+            "block_description": "Turpis nunc eget lorem dolor sed viverra ipsum nunc. Non enim praesent elementum facilisis leo. Netus et malesuada fames ac turpis egestas integer eget.",
+            "additional_description": "Wedding Rigns . Engagement Rings",
+            "block_button_text": "Shop Now",
+            "block_button_link": "shopify://collections",
+            "desktop_content_alignment": "left",
+            "sub_main_heading": "",
+            "reverse_column": false
+          }
+        }
+      },
+      "block_order": [
+        "2f58b43e-8fc9-4edb-a7f8-4ab5e880de34"
+      ],
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": false,
+        "bg_image_check": true,
+        "bg_image": "shopify://shop_images/product_grid.png",
+        "title": "",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "Button label",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "banner_style": "list",
+        "grid-column": "1",
+        "image_ratio": "adapt",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_class_name": "custom-video-grid"
+      },
+      "disabled": true
+    },
+    "26e74c58-ef1f-4f47-bfc2-c812326d2174": {
+      "type": "featured-collection",
+      "settings": {
+        "page_full_width": false,
+        "page_full_width_spacing": false,
+        "title": "Trending jewellery",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "center",
+        "collection": "trending-jewelry",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_new_tag": false,
+        "show_rating": false,
+        "padding_top": 48,
+        "padding_bottom": 32,
+        "custom_class_name": "",
+        "swiper_enable": false,
+        "desktop_column": 4,
+        "laptop_column": 4,
+        "tablet_column": 3,
+        "mobile_column": 1,
+        "centered_slide": false,
+        "swiper_pagination": false,
+        "swiper_navigation": false,
+        "auto_play": 0,
+        "swipe_on_mobile": false,
+        "arrow_on_mobile": false,
+        "columns_mobile": "2"
+      },
+      "disabled": true
+    },
+    "a8ee0ba8-ca46-4373-bcb4-8cc123b9a10a": {
+      "type": "featured-collection",
+      "settings": {
+        "page_full_width": false,
+        "page_full_width_spacing": false,
+        "title": "The bangle edit",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "shopify://collections",
+        "button_style_secondary": false,
+        "column_alignment": "center",
+        "collection": "bangles",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_new_tag": false,
+        "show_rating": false,
+        "padding_top": 48,
+        "padding_bottom": 32,
+        "custom_class_name": "",
+        "swiper_enable": false,
+        "desktop_column": 3,
+        "laptop_column": 3,
+        "tablet_column": 3,
+        "mobile_column": 1,
+        "centered_slide": true,
+        "swiper_pagination": false,
+        "swiper_navigation": true,
+        "auto_play": 0,
+        "swipe_on_mobile": false,
+        "arrow_on_mobile": true,
+        "columns_mobile": "2"
+      },
+      "disabled": true
+    },
+    "3c69ebd0-670d-4776-83da-299222d9d5e0": {
+      "type": "support-block",
+      "blocks": {
+        "template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_41.svg",
+            "icon_class": "",
+            "title": "Free Delivery",
+            "text": "<p>Free Shipping Across Country </p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_39.svg",
+            "icon_class": "",
+            "title": "24x7 Support",
+            "text": "<p>24 Hour Online Customer Support </p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_37.svg",
+            "icon_class": "",
+            "title": "Easy Returns",
+            "text": "<p>Easily Return Within A Week Based On Return Policy</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "54ea6394-be16-444f-b447-ae253eecba58": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_38.svg",
+            "icon_class": "",
+            "title": "Payment Security",
+            "text": "<p>We Provide 100% Payment Security</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-0",
+        "template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-1",
+        "template--19096903942466__3c69ebd0-670d-4776-83da-299222d9d5e0-16844300261e7c263e-2",
+        "54ea6394-be16-444f-b447-ae253eecba58"
+      ],
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": true,
+        "title": "",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "left",
+        "columns_desktop": 4,
+        "background_style": "primary",
+        "color_scheme": "background-2",
+        "block_style": "list__item",
+        "block_column_alignment": "left",
+        "icon_outer_size": "100",
+        "icon_size": "55",
+        "image_radius": "50%",
+        "block_color_scheme": "background-1",
+        "vertical_position": "veritcal_center",
+        "padding_top": 120,
+        "padding_bottom": 120,
+        "swiper_enable": false,
+        "desktop_column": 4,
+        "tablet_column": 3,
+        "mobile_column": 1,
+        "swiper_pagination": false,
+        "swiper_navigation": false,
+        "auto_play": 0,
+        "swipe_on_mobile": false,
+        "arrow_on_mobile": false,
+        "columns_mobile": "1",
+        "custom_class_name": ""
+      },
+      "disabled": true
+    },
+    "89bfc9c8-b67f-44a0-8f31-74e83e0ab994": {
+      "type": "testimonials",
+      "blocks": {
+        "template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-0": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/AdobeStock_356686891_2x_68da6dc9-bdf3-4f2c-8544-383bd9c76f06.jpg",
+            "author": "Kuttan Dev",
+            "job_title": "General Manager",
+            "quote": "<p>Pulvinar etiam non quam lacus suspendisse faucibus interdum posuere. Dui sapien eget mi proin sed libero enim sed faucibus. Metus aliquam eleifend mi in nulla. Aliquet bibendum enim facilisis gravida. Lacus vestibulum sed arcu non odio. Rhoncus est pellentesque elit ullamcorper dignissim cras tincidunt lobortis. Fermentum leo vel orci porta non pulvinar.</p>",
+            "star": "3",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-1": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/AdobeStock_260036118_2x_32bbae6a-8502-44ad-bfcf-2d1139e5a05d.jpg",
+            "author": "Kuttan Dev",
+            "job_title": "General Manager",
+            "quote": "<p>Duis ultricies lacus sed turpis tincidunt id aliquet risus. Cras semper auctor neque vitae tempus quam. Lectus arcu bibendum at varius vel. Convallis aenean et tortor at risus viverra adipiscing. Aliquam sem fringilla ut morbi tincidunt augue interdum. Dictumst quisque sagittis purus sit. Sed cras ornare arcu dui. Tellus in hac habitasse platea dictumst. </p>",
+            "star": "3",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-2": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/AdobeStock_242824577_2x_e4c55ec5-ac3d-4137-89e2-6f15b84bc615.jpg",
+            "author": "Kuttan Dev",
+            "job_title": "General Manager",
+            "quote": "<p>Nec tincidunt praesent semper feugiat. Viverra mauris in aliquam sem fringilla ut morbi. Imperdiet massa tincidunt nunc pulvinar sapien et ligula ullamcorper. Lorem donec massa sapien faucibus et. Leo urna molestie at elementum eu facilisis sed odio morbi. Magna fringilla urna porttitor rhoncus dolor purus. Nisl nisi scelerisque eu ultrices vitae auctor eu.</p>",
+            "star": "3",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "d7a3412e-3b68-42e9-a2ae-b4051d108949": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/home-testimonial-1.jpg",
+            "author": "Julia Dev",
+            "job_title": "General Manager",
+            "quote": "<p>Purus viverra accumsan in nisl nisi scelerisque eu ultrices. Massa id neque aliquam vestibulum morbi blandit cursus. Risus at ultrices mi tempus imperdiet nulla malesuada pellentesque. Gravida dictum fusce ut placerat orci. Ultrices neque ornare aenean euismod elementum nisi. Diam maecenas ultricies mi eget mauris pharetra et ultrices.</p>",
+            "star": "3",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "47834632-9635-4241-970e-9452551f6daf": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/AdobeStock_260036118_2x_32bbae6a-8502-44ad-bfcf-2d1139e5a05d.jpg",
+            "author": "Kuttan Dev",
+            "job_title": "General Manager",
+            "quote": "<p>Duis at consectetur lorem donec. Semper quis lectus nulla at volutpat diam ut venenatis. Pellentesque massa placerat duis ultricies lacus sed turpis. Duis ut diam quam nulla porttitor massa id neque aliquam. Turpis nunc eget lorem dolor. Ac tortor dignissim convallis aenean et. Nisi lacus sed viverra tellus in. Mi quis hendrerit dolor magna eget est.</p>",
+            "star": "3",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "cf250e3f-b1d1-4170-a1b3-1f4713785744": {
+          "type": "text",
+          "settings": {
+            "image": "shopify://shop_images/AdobeStock_242824577_2x_e4c55ec5-ac3d-4137-89e2-6f15b84bc615.jpg",
+            "author": "Kuttan Dev",
+            "job_title": "General Manager",
+            "quote": "<p>Semper eget duis at tellus at urna condimentum. Diam quis enim lobortis scelerisque fermentum dui faucibus in ornare. Ipsum dolor sit amet consectetur adipiscing elit duis tristique sollicitudin. Maecenas sed enim ut sem viverra aliquet eget sit amet. Integer quis auctor elit sed vulputate mi sit amet Odio tempor Purus.</p>",
+            "star": "3",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-0",
+        "template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-1",
+        "template--19096903942466__89bfc9c8-b67f-44a0-8f31-74e83e0ab994-16844745086328861e-2",
+        "d7a3412e-3b68-42e9-a2ae-b4051d108949",
+        "47834632-9635-4241-970e-9452551f6daf",
+        "cf250e3f-b1d1-4170-a1b3-1f4713785744"
+      ],
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": true,
+        "title": "Our Happy Customer Thoughts",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "Accumsan sit amet nulla facilisi. Blandit cursus risus at ultrices mi. Ac tortor vitae purus faucibus ornare suspendisse sed nisi. Lacus vestibulum sed arcu non.",
+        "button_label": "",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "center",
+        "color_scheme": "background-1",
+        "testimonial_text_alignment": "left",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "custom_class_name": "",
+        "desktop_column": 3,
+        "laptop_column": 2,
+        "tablet_column": 1,
+        "mobile_column": 1,
+        "centered_slide": false,
+        "swiper_pagination": true,
+        "swiper_navigation": false,
+        "auto_play": 0
+      },
+      "disabled": true
+    },
+    "57a0c164-1f0f-431f-9a00-facd80ae8b22": {
+      "type": "newsletter",
+      "blocks": {
+        "template--19096903942466__57a0c164-1f0f-431f-9a00-facd80ae8b22-1684475637d22a5c73-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "New pieces and offers in your inbox",
+            "heading_size": "h1"
+          }
+        },
+        "template--19096903942466__57a0c164-1f0f-431f-9a00-facd80ae8b22-1684475637d22a5c73-2": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--19096903942466__57a0c164-1f0f-431f-9a00-facd80ae8b22-1684475637d22a5c73-0",
+        "template--19096903942466__57a0c164-1f0f-431f-9a00-facd80ae8b22-1684475637d22a5c73-2"
+      ],
+      "settings": {
+        "color_scheme": "background-1",
+        "full_width": false,
+        "newletter_icon": "shopify://shop_images/newsletter.png",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "custom_class_name": ""
+      }
+    },
+    "850f7da6-00ea-428b-839b-78ee33a5960b": {
+      "type": "instagram-gallery",
+      "blocks": {
+        "85fc572c-6d1c-457c-9607-f29462b9a20b": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/insta-1.jpg",
+            "show_content": true,
+            "icon_class": true,
+            "block_sub_title": "",
+            "block_description": "",
+            "block_button_label": "",
+            "block_button_link": "shopify://collections",
+            "desktop_content_alignment": "center"
+          }
+        },
+        "8480f711-4e2b-492e-aa61-b8f77d299223": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/insta-3.jpg",
+            "show_content": true,
+            "icon_class": true,
+            "block_sub_title": "",
+            "block_description": "",
+            "block_button_label": "",
+            "block_button_link": "shopify://collections",
+            "desktop_content_alignment": "center"
+          }
+        },
+        "033c4e8f-a366-4c80-86cc-dbad90f34bff": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/insta-4.jpg",
+            "show_content": true,
+            "icon_class": true,
+            "block_sub_title": "",
+            "block_description": "",
+            "block_button_label": "",
+            "block_button_link": "shopify://collections",
+            "desktop_content_alignment": "center"
+          }
+        },
+        "973cd0cf-c2d2-48ec-aa0a-1a4227da9618": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/insta-5.jpg",
+            "show_content": true,
+            "icon_class": true,
+            "block_sub_title": "",
+            "block_description": "",
+            "block_button_label": "",
+            "block_button_link": "shopify://collections",
+            "desktop_content_alignment": "center"
+          }
+        },
+        "7e507ac7-f695-47e1-88a0-90065f29cf95": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/insta-6.jpg",
+            "show_content": true,
+            "icon_class": true,
+            "block_sub_title": "",
+            "block_description": "",
+            "block_button_label": "",
+            "block_button_link": "shopify://collections",
+            "desktop_content_alignment": "center"
+          }
+        },
+        "e247a2d1-d446-42c1-824f-89dfd7ffaa9f": {
+          "type": "text",
+          "settings": {
+            "block_image": "shopify://shop_images/AdobeStock_220779333_2x_e620ac80-254f-477d-89fc-0604990b0535.png",
+            "show_content": true,
+            "icon_class": true,
+            "block_sub_title": "",
+            "block_description": "",
+            "block_button_label": "",
+            "block_button_link": "shopify://collections",
+            "desktop_content_alignment": "center"
+          }
+        }
+      },
+      "block_order": [
+        "85fc572c-6d1c-457c-9607-f29462b9a20b",
+        "8480f711-4e2b-492e-aa61-b8f77d299223",
+        "033c4e8f-a366-4c80-86cc-dbad90f34bff",
+        "973cd0cf-c2d2-48ec-aa0a-1a4227da9618",
+        "7e507ac7-f695-47e1-88a0-90065f29cf95",
+        "e247a2d1-d446-42c1-824f-89dfd7ffaa9f"
+      ],
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": true,
+        "title": "@tritiya_Jewel",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "column_alignment": "center",
+        "button_label": "Button label",
+        "button_link": "",
+        "color_scheme": "background-1",
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "swiper_enable": true,
+        "desktop_column": 6,
+        "tablet_column": 3,
+        "mobile_column": 1,
+        "centered_slide": false,
+        "swiper_pagination": false,
+        "swiper_navigation": false,
+        "auto_play": 0,
+        "swipe_on_mobile": false,
+        "arrow_on_mobile": false,
+        "columns_mobile": "1",
+        "custom_class_name": ""
+      },
+      "disabled": true
+    },
+    "landing": {
+      "type": "jewel-landing",
+      "settings": {
+        "image": "shopify://shop_images/mobile-slider-1.jpg",
+        "collection": "trending-jewelry",
+        "kicker": "Discover your next favourite",
+        "title": "Jewellery for",
+        "accent": "every moment",
+        "button": "Explore jewellery"
+      },
+      "blocks": {
+        "link0": {
+          "type": "link",
+          "settings": {
+            "collection": "trending-jewelry",
+            "label": "Trending"
+          }
+        },
+        "link1": {
+          "type": "link",
+          "settings": {
+            "collection": "bangles",
+            "label": "Bangles"
+          }
+        },
+        "link2": {
+          "type": "link",
+          "settings": {
+            "collection": "wedding-rings",
+            "label": "Wedding rings"
+          }
+        }
+      },
+      "block_order": [
+        "link0",
+        "link1",
+        "link2"
+      ]
+    },
+    "catalog_home": {
+      "type": "catalog-home",
+      "settings": {
+        "heading": "Explore our collections"
+      }
+    },
+    "trending_edit": {
+      "type": "featured-collection",
+      "settings": {
+        "page_full_width": false,
+        "page_full_width_spacing": false,
+        "title": "Trending jewellery",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "center",
+        "collection": "trending-jewelry",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_new_tag": false,
+        "show_rating": false,
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "custom_class_name": "",
+        "swiper_enable": false,
+        "desktop_column": 4,
+        "laptop_column": 4,
+        "tablet_column": 3,
+        "mobile_column": 1,
+        "centered_slide": false,
+        "swiper_pagination": false,
+        "swiper_navigation": false,
+        "auto_play": 0,
+        "swipe_on_mobile": false,
+        "arrow_on_mobile": false,
+        "columns_mobile": "2"
+      }
+    },
+    "bangle_edit": {
+      "type": "featured-collection",
+      "settings": {
+        "page_full_width": false,
+        "page_full_width_spacing": false,
+        "title": "The bangle edit",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "center",
+        "collection": "bangles",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_new_tag": false,
+        "show_rating": false,
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "custom_class_name": "",
+        "swiper_enable": false,
+        "desktop_column": 4,
+        "laptop_column": 4,
+        "tablet_column": 3,
+        "mobile_column": 1,
+        "centered_slide": false,
+        "swiper_pagination": false,
+        "swiper_navigation": false,
+        "auto_play": 0,
+        "swipe_on_mobile": false,
+        "arrow_on_mobile": false,
+        "columns_mobile": "2"
+      }
+    },
+    "wedding_edit": {
+      "type": "featured-collection",
+      "settings": {
+        "page_full_width": false,
+        "page_full_width_spacing": false,
+        "title": "Wedding rings",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "center",
+        "collection": "wedding-rings",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_new_tag": false,
+        "show_rating": false,
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "custom_class_name": "",
+        "swiper_enable": false,
+        "desktop_column": 4,
+        "laptop_column": 4,
+        "tablet_column": 3,
+        "mobile_column": 1,
+        "centered_slide": false,
+        "swiper_pagination": false,
+        "swiper_navigation": false,
+        "auto_play": 0,
+        "swipe_on_mobile": false,
+        "arrow_on_mobile": false,
+        "columns_mobile": "2"
+      }
+    },
+    "all_jewellery": {
+      "type": "featured-collection",
+      "settings": {
+        "page_full_width": false,
+        "page_full_width_spacing": false,
+        "title": "Discover all jewellery",
+        "heading_size": "h1",
+        "sub_heading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style_secondary": false,
+        "column_alignment": "center",
+        "collection": "all",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_new_tag": false,
+        "show_rating": false,
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "custom_class_name": "",
+        "swiper_enable": false,
+        "desktop_column": 4,
+        "laptop_column": 4,
+        "tablet_column": 3,
+        "mobile_column": 1,
+        "centered_slide": false,
+        "swiper_pagination": false,
+        "swiper_navigation": false,
+        "auto_play": 0,
+        "swipe_on_mobile": false,
+        "arrow_on_mobile": false,
+        "columns_mobile": "2"
+      }
+    }
+  },
+  "order": [
+    "landing",
+    "catalog_home",
+    "trending_edit",
+    "bangle_edit",
+    "wedding_edit",
+    "all_jewellery",
+    "57a0c164-1f0f-431f-9a00-facd80ae8b22",
+    "bf059b5f-860d-4006-9cd7-fc4b068e7cc7",
+    "23e21bf2-14f3-498e-a9b6-ffec527051e4",
+    "67939cbb-4c4c-43c6-af7d-2a64a8e124c6",
+    "21d5ae20-aaad-4b2c-8c22-df33db267231",
+    "faddb842-1d55-492d-8dfe-24b699b3d5a2",
+    "219c3b0d-5439-4844-9276-e43a59742a5e",
+    "26e74c58-ef1f-4f47-bfc2-c812326d2174",
+    "a8ee0ba8-ca46-4373-bcb4-8cc123b9a10a",
+    "3c69ebd0-670d-4776-83da-299222d9d5e0",
+    "89bfc9c8-b67f-44a0-8f31-74e83e0ab994",
+    "850f7da6-00ea-428b-839b-78ee33a5960b"
+  ]
+}
