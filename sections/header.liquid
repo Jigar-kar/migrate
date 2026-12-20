@@ -321,7 +321,7 @@ ul.dt-nav.dt-desktop-menu > li.top-level-link a.dt-sc-nav-link span:not(.dt-sc-c
       </button>
             <div class="menu-drawer__inner-container">
               <div class="menu-drawer__navigation-container">
-                 <nav class="menu-drawer__navigation">
+                 <nav class="menu-drawer__navigation"><div class="drawer-brand"><span>THE JEWELLERY EDIT</span><strong>{{ shop.name | escape }}</strong></div><form class="drawer-search" action="{{ routes.search_url }}" method="get" role="search"><label class="visually-hidden" for="DrawerSearch-{{ section.id }}">Search jewellery</label><input id="DrawerSearch-{{ section.id }}" type="search" name="q" placeholder="Find your next favourite"><button type="submit" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg></button></form>
                   {%- if section.settings.menu != blank -%}
                     <ul class="menu-drawer__menu has-submenu list-menu dt-sc-list-inline" role="list"> 
                     {%- for link in linklists[section.settings.menu].links -%}  
@@ -336,7 +336,7 @@ ul.dt-nav.dt-desktop-menu > li.top-level-link a.dt-sc-nav-link span:not(.dt-sc-c
                     {%- endif -%}
                     </ul>
                     {%- endif -%}
-                  </nav>
+                  <div class="drawer-discovery"><p>EXPLORE COLLECTIONS</p><div class="drawer-collections">{% assign drawer_count = 0 %}{% for group in collections %}{% if group.products_count > 0 and group.handle != 'all' and group.handle != 'frontpage' %}{% assign drawer_photo = group.featured_image | default: group.products.first.featured_image %}<a href="{{ group.url }}">{% if drawer_photo != blank %}{{ drawer_photo | image_url: width: 180 | image_tag: loading: 'lazy', widths: '90, 180', sizes: '90px' }}{% endif %}<span>{{ group.title | escape }}</span></a>{% assign drawer_count = drawer_count | plus: 1 %}{% if drawer_count == 4 %}{% break %}{% endif %}{% endif %}{% endfor %}</div><a class="drawer-shop" href="{{ routes.all_products_collection_url }}">Shop all jewellery <span aria-hidden="true">→</span></a></div></nav>
                 <div class="menu-drawer__utility-links">
                   {%- if shop.customer_accounts_enabled -%}
                     <a href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}" class="menu-drawer__account link focus-inset h5">
@@ -1243,6 +1243,38 @@ ul.dt-nav.dt-desktop-menu > li.top-level-link a.dt-sc-nav-link span:not(.dt-sc-c
   </script>
 {%- endif -%}
 
+<style>
+#menu-drawer{background:#faf7f2;color:#591d32;width:min(92vw,420px);border:0;box-shadow:12px 0 45px #29121c30}
+.js #menu-drawer{height:100vh;height:100dvh;max-height:100dvh}
+#menu-drawer .menu-drawer__inner-container{height:100%;padding-top:52px;box-sizing:border-box}
+#menu-drawer .menu-drawer__navigation-container{height:100%;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;overflow:hidden}
+#menu-drawer .menu-drawer__navigation{height:auto;min-height:0;flex:1;overflow-y:auto;overscroll-behavior:contain;margin:0;padding:12px 22px 24px}
+#menu-drawer .drawer-brand{display:flex;flex-direction:column;gap:5px;padding:4px 0 20px;border-bottom:1px solid #dfd4c9}
+#menu-drawer .drawer-brand span,#menu-drawer .drawer-discovery p{font-size:10px;letter-spacing:.18em;color:#805d35}
+#menu-drawer .drawer-brand strong{font:400 30px/1.2 Georgia,serif;color:#591d32}
+#menu-drawer .drawer-search{display:flex;margin:18px 0;border:1px solid #dfd4c9;background:white}
+#menu-drawer .drawer-search input{width:100%;min-width:0;border:0;background:transparent;padding:12px;font-size:16px;color:#292321}
+#menu-drawer .drawer-search button{background:transparent;border:0;color:#591d32;padding:10px;display:grid;place-items:center;cursor:pointer}
+#menu-drawer .menu-drawer__menu{display:block;margin:0;padding:0}
+#menu-drawer .menu-drawer__menu>li{display:block;width:100%;border-bottom:1px solid #e9e0d7}
+#menu-drawer .menu-drawer__menu-item{color:#591d32;font-size:16px;padding:13px 10px;min-height:44px;transition:background .2s}
+#menu-drawer .menu-drawer__menu-item--active{background:#efe5df;color:#591d32}
+#menu-drawer .drawer-discovery{margin-top:24px}
+#menu-drawer .drawer-collections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#menu-drawer .drawer-collections a{display:flex;flex-direction:column;gap:6px;color:#591d32;text-decoration:none;font-size:12px}
+#menu-drawer .drawer-collections img{width:100%;aspect-ratio:1.4;object-fit:cover;display:block}
+#menu-drawer .drawer-shop{display:flex;justify-content:space-between;background:#591d32;color:white;text-decoration:none;padding:14px;margin-top:18px;font-size:14px}
+#menu-drawer .menu-drawer__utility-links{flex-shrink:0;background:#efe7df;padding:12px 22px calc(12px + env(safe-area-inset-bottom,0px))}
+#menu-drawer .menu-drawer__account{color:#591d32;margin:0;padding:8px 0;font-size:14px}
+#menu-drawer .list-social{display:flex!important;flex-direction:row!important;flex-wrap:wrap;gap:10px;margin:8px 0 0;padding:0}
+#menu-drawer .list-social:empty{display:none!important}
+#menu-drawer .list-social__item{width:auto!important;display:block}
+#menu-drawer .list-social__link{display:grid;place-items:center;width:40px;height:40px;border:1px solid #d8c7b8;border-radius:50%;color:#591d32}
+#menu-drawer .header-drawer__close{z-index:5;color:#591d32}
+#menu-drawer .menu-drawer__submenu{background:#faf7f2}
+#menu-drawer a:focus-visible,#menu-drawer button:focus-visible,#menu-drawer input:focus-visible{outline:2px solid #805d35;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){#menu-drawer,#menu-drawer *{transition:none!important}}
+</style>
 {% schema %}
 {
   "name": "t:sections.header.name",
