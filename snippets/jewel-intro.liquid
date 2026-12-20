@@ -1,0 +1,48 @@
+<style>
+  #jewel-intro {
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:2147483646;
+    background:radial-gradient(ellipse at center,#542a30,#250f16);
+    color:#ffedcf;
+    align-content:center;
+    justify-items:center;
+    text-align:center;
+  }
+  #jewel-intro svg {width:108px;stroke-dasharray:420;animation:gemTrace 1.45s ease-out both}
+  #jewel-intro strong {font:normal clamp(32px,6vw,82px)/1.25 Georgia,serif;max-width:90vw;overflow-wrap:anywhere;animation:gemTitle 1s .18s both}
+  #jewel-intro button {position:absolute;bottom:8%;color:inherit;background:none;border:1px solid #e9c39280;padding:12px 24px;font:14px/1.5 sans-serif;cursor:pointer}
+  @media (prefers-reduced-motion:no-preference) {
+    #jewel-intro.play {display:grid;animation:gemExit .55s 1.8s both}
+    body:has(#jewel-intro.play) .jewel :is(h1,p,svg path,.jewel-art > *) {animation-delay:1.85s}
+  }
+  @keyframes gemTrace {from{stroke-dashoffset:420}to{stroke-dashoffset:0}}
+  @keyframes gemTitle {from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @keyframes gemExit {from{opacity:1;visibility:visible}to{opacity:0;visibility:hidden}}
+</style>
+<div id="jewel-intro">
+  <svg viewBox="0 0 120 100" fill="none" stroke="#edc68d" stroke-width="1.5" aria-hidden="true">
+    <path d="M14 38L35 15H85L106 38L60 88Z M14 38H106 M35 15L42 38L60 88L78 38L85 15 M42 38L60 15L78 38"/>
+  </svg>
+  <strong>{% if shop.name == 'My Store' %}Everyday radiance{% else %}{{ shop.name | escape }}{% endif %}</strong>
+  <button type="button">Skip intro →</button>
+</div>
+<script>
+  (() => {
+    const intro = document.getElementById('jewel-intro');
+    if (location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    function closeIntro() {
+      intro.remove();
+      document.removeEventListener('keydown', escape);
+      document.removeEventListener('focusin', focus);
+    }
+    function escape(event) { if (event.key === 'Escape') closeIntro(); }
+    function focus(event) { if (!intro.contains(event.target)) closeIntro(); }
+    intro.querySelector('button').addEventListener('click', closeIntro);
+    document.addEventListener('keydown', escape);
+    document.addEventListener('focusin', focus);
+    intro.classList.add('play');
+    setTimeout(closeIntro, 2450);
+  })();
+</script>
