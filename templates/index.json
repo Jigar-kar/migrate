@@ -858,10 +858,10 @@
       "settings": {
         "image": "shopify://shop_images/mobile-slider-1.jpg",
         "collection": "trending-jewelry",
-        "kicker": "Discover your next favourite",
-        "title": "Jewellery for",
-        "accent": "every moment",
-        "button": "Explore jewellery"
+        "kicker": "The jewellery edit",
+        "title": "Elegance in",
+        "accent": "every detail.",
+        "button": "Discover the collection"
       },
       "blocks": {
         "link0": {
@@ -1061,14 +1061,36 @@
         "arrow_on_mobile": false,
         "columns_mobile": "2"
       }
+    },
+    "editorial_moments": {
+      "type": "luxury-editorial",
+      "settings": {
+        "collection": "trending-jewelry",
+        "kicker": "The everyday edit",
+        "heading": "Small details. Lasting impressions.",
+        "description": "Find pieces that feel like you, from everyday favourites to statement jewellery.",
+        "button": "Explore the edit"
+      }
+    },
+    "editorial_gifting": {
+      "type": "luxury-editorial",
+      "settings": {
+        "collection": "wedding-rings",
+        "kicker": "Meaningful moments",
+        "heading": "A little more than a gift.",
+        "description": "Discover jewellery for celebrations, milestones and the people who matter.",
+        "button": "Discover jewellery"
+      }
     }
   },
   "order": [
     "landing",
     "catalog_home",
     "trending_edit",
+    "editorial_moments",
     "bangle_edit",
     "wedding_edit",
+    "editorial_gifting",
     "all_jewellery",
     "57a0c164-1f0f-431f-9a00-facd80ae8b22",
     "bf059b5f-860d-4006-9cd7-fc4b068e7cc7",
