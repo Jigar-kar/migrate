@@ -1426,7 +1426,51 @@
           render 'enquiry-form'
         endif
       %}
-{%  render 'sticky-cart-bar' %}
+{% if section.settings.enable_sticky_bar %}
+  <style>
+    .purchase-strip:not([hidden]) {
+      display:flex; align-items:center; justify-content:center; gap:20px;
+      position:fixed; inset:auto 0 0; z-index:5;
+      padding:12px 5% calc(12px + env(safe-area-inset-bottom));
+      background:#fffaf3; border-top:1px solid #dfd4c6; color:#421828;
+    }
+    .purchase-strip strong {overflow:hidden; white-space:nowrap; text-overflow:ellipsis}
+    .purchase-strip button {flex:none; background:#591d32; color:white; padding:12px 24px; min-height:46px; border:0; cursor:pointer}
+    .purchase-strip button:disabled {opacity:.6; cursor:default}
+  </style>
+  <div class="purchase-strip" hidden>
+    <strong>{{ product.title | escape }}</strong>
+    <button type="button"></button>
+  </div>
+  <script>
+    (() => {
+      const strip = document.currentScript.previousElementSibling;
+      const form = document.getElementById({{ product_form_id | json }});
+      const add = form?.querySelector('.product-form__submit');
+      if (!add || !window.IntersectionObserver) return;
+      const action = strip.querySelector('button');
+      function sync() {
+        action.textContent = add.textContent.trim();
+        action.disabled = add.disabled || add.getAttribute('aria-disabled') === 'true';
+      }
+      sync();
+      const changes = new MutationObserver(sync);
+      changes.observe(add, {attributes:true, childList:true, subtree:true, characterData:true});
+      action.addEventListener('click', () => add.click());
+      const visibility = new IntersectionObserver(([entry]) => {
+        strip.hidden = entry.boundingClientRect.bottom >= 0;
+      });
+      visibility.observe(add);
+      function cleanup(event) {
+        if (!event.target.contains(strip)) return;
+        changes.disconnect();
+        visibility.disconnect();
+        document.removeEventListener('shopify:section:unload', cleanup);
+      }
+      document.addEventListener('shopify:section:unload', cleanup);
+    })();
+  </script>
+{% endif %}
       <script>
         document.addEventListener('DOMContentLoaded', function() {
           function isIE() {
