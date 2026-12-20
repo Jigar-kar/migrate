@@ -890,13 +890,15 @@
         "link0",
         "link1",
         "link2"
-      ]
+      ],
+      "disabled": true
     },
     "catalog_home": {
       "type": "catalog-home",
       "settings": {
         "heading": "Explore our collections"
-      }
+      },
+      "disabled": true
     },
     "trending_edit": {
       "type": "featured-collection",
@@ -937,7 +939,8 @@
         "swipe_on_mobile": false,
         "arrow_on_mobile": false,
         "columns_mobile": "2"
-      }
+      },
+      "disabled": true
     },
     "bangle_edit": {
       "type": "featured-collection",
@@ -978,7 +981,8 @@
         "swipe_on_mobile": false,
         "arrow_on_mobile": false,
         "columns_mobile": "2"
-      }
+      },
+      "disabled": true
     },
     "wedding_edit": {
       "type": "featured-collection",
@@ -1019,7 +1023,8 @@
         "swipe_on_mobile": false,
         "arrow_on_mobile": false,
         "columns_mobile": "2"
-      }
+      },
+      "disabled": true
     },
     "all_jewellery": {
       "type": "featured-collection",
@@ -1060,7 +1065,8 @@
         "swipe_on_mobile": false,
         "arrow_on_mobile": false,
         "columns_mobile": "2"
-      }
+      },
+      "disabled": true
     },
     "editorial_moments": {
       "type": "luxury-editorial",
@@ -1070,7 +1076,8 @@
         "heading": "Small details. Lasting impressions.",
         "description": "Find pieces that feel like you, from everyday favourites to statement jewellery.",
         "button": "Explore the edit"
-      }
+      },
+      "disabled": true
     },
     "editorial_gifting": {
       "type": "luxury-editorial",
@@ -1080,10 +1087,68 @@
         "heading": "A little more than a gift.",
         "description": "Discover jewellery for celebrations, milestones and the people who matter.",
         "button": "Discover jewellery"
-      }
+      },
+      "disabled": true
+    },
+    "velvet": {
+      "type": "velvet-home",
+      "settings": {},
+      "blocks": {
+        "oval": {
+          "type": "shape",
+          "settings": {
+            "cut": "Oval",
+            "note": "An elongated curve gives the oval its soft outline. Try it with a narrow band to emphasise its length."
+          }
+        },
+        "round": {
+          "type": "shape",
+          "settings": {
+            "cut": "Round",
+            "note": "A circular outline suits a simple solitaire and pairs easily with a curved wedding band."
+          }
+        },
+        "emerald": {
+          "type": "shape",
+          "settings": {
+            "cut": "Emerald",
+            "note": "Long, straight facets create broad flashes of light. A plain band echoes the clean lines."
+          }
+        },
+        "pear": {
+          "type": "shape",
+          "settings": {
+            "cut": "Pear",
+            "note": "A rounded base meets a single point. Wear the tip towards your fingertip or turn it around."
+          }
+        },
+        "marquise": {
+          "type": "shape",
+          "settings": {
+            "cut": "Marquise",
+            "note": "Two pointed ends give this shape a long, slender profile. A protective setting can shield both tips."
+          }
+        },
+        "cushion": {
+          "type": "shape",
+          "settings": {
+            "cut": "Cushion",
+            "note": "Soft corners round off a square outline. A fine halo brings out the curves."
+          }
+        }
+      },
+      "block_order": [
+        "oval",
+        "round",
+        "emerald",
+        "pear",
+        "marquise",
+        "cushion"
+      ]
     }
   },
   "order": [
+    "velvet",
     "landing",
     "catalog_home",
     "trending_edit",

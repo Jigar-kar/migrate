@@ -1,0 +1,117 @@
+{{ 'velvet.css' | asset_url | stylesheet_tag }}
+{% assign v = section.settings %}
+{% assign help = v.contact | default: pages.contact.url | default: routes.root_url %}
+{% assign shop_url = v.collection.url | default: routes.all_products_collection_url %}
+<div class="velvet">
+  <section class="vh-lead">
+    <div class="vh-copy">
+      <small>{{ v.kicker | escape }}</small>
+      <h1>{{ v.heading | escape }} <em>{{ v.italic | escape }}</em></h1>
+      <div class="vh-actions">
+        <a class="vh-button" href="{{ shop_url }}">Shop jewellery <span aria-hidden="true">→</span></a>
+        <a href="#shape-guide">Explore stone shapes</a>
+      </div>
+    </div>
+    {% if v.hero != blank %}
+      {{ v.hero | image_url: width: 1600 | image_tag: widths: '480,750,1000,1300,1600', sizes: '(max-width: 749px) 100vw, 50vw', fetchpriority: 'high' }}
+    {% else %}
+      <img src="{{ 'velvet-ring.webp' | asset_url }}" width="1254" height="1254" fetchpriority="high" alt="Oval solitaire on a gold band against burgundy velvet">
+    {% endif %}
+  </section>
+  {% capture links %}
+    {% for group in collections %}
+      {% unless group.handle == 'all' or group.handle == 'frontpage' or group.products_count == 0 %}
+        <a href="{{ group.url }}">{{ group.title | escape }}</a>
+      {% endunless %}
+    {% endfor %}
+  {% endcapture %}
+  <nav aria-label="Shop collections">
+    <a href="{{ routes.all_products_collection_url }}">All jewellery</a>{{ links }}
+    <a href="#gift-guide">Gift advice</a><a href="{{ help }}">Contact us</a>
+  </nav>
+  <section id="shape-guide" class="vh-guide">
+    <small>The stone guide</small>
+    <h2>Which shape feels like you?</h2>
+    <div class="vh-cuts">
+      {% for block in section.blocks %}
+        <button type="button" aria-pressed="{{ forloop.first }}" data-note="{{ block.settings.note | escape }}" {{ block.shopify_attributes }}>
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            {% case block.settings.cut %}
+              {% when 'Round' %}<circle cx="40" cy="40" r="32"/><path d="M8 40L17 17 40 8 63 17 72 40 63 63 40 72 17 63Z M17 17L63 63M17 63L63 17"/>
+              {% when 'Oval' %}<ellipse cx="40" cy="40" rx="24" ry="34"/><path d="M16 40L40 6 64 40 40 74Z M23 16L57 64M23 64L57 16"/>
+              {% when 'Pear' %}<path d="M40 5Q15 36 15 49A25 25 0 0 0 65 49Q65 36 40 5ZM40 5L28 50 40 74 52 50Z M15 49L40 31 65 49 40 61Z"/>
+              {% when 'Emerald' %}<path d="M17 16L26 7H54L63 16V64L54 73H26L17 64Z M24 20L30 14H50L56 20V60L50 66H30L24 60Z M17 16L30 24M63 16L50 24M17 64L30 56M63 64L50 56"/>
+              {% when 'Marquise' %}<path d="M40 4Q-1 40 40 76Q81 40 40 4ZM40 4L28 40 40 76 52 40Z M20 40L40 23 60 40 40 57Z"/>
+              {% else %}<rect x="10" y="10" width="60" height="60" rx="19"/><path d="M14 17L66 63M14 63L66 17M10 40L40 10 70 40 40 70Z"/>
+            {% endcase %}
+            {% unless block.settings.cut == 'Pear' or block.settings.cut == 'Marquise' %}<path d="M30 24H50L55 40 50 56H30L25 40Z"/>{% endunless %}
+          </svg>
+          {{ block.settings.cut }}
+        </button>
+      {% endfor %}
+    </div>
+    <p aria-live="polite">{{ section.blocks.first.settings.note | escape }}</p>
+    <a href="{{ help }}">Ask about a shape →</a>
+  </section>
+  {% assign picks = v.collection.products | default: collections.all.products %}
+  {% capture cards %}
+    {% assign count = 0 %}
+    {% for item in picks %}
+      {% if item.handle == 'test' or item.featured_image == blank %}{% continue %}{% endif %}
+      <a href="{{ item.url }}">
+        {{ item.featured_image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '320,480,640,800' }}
+        <strong>{{ item.title | escape }}</strong>
+        {% if item.price_varies %}From {% endif %}{{ item.price | money }}
+        {% unless item.available %} · Sold out{% endunless %}
+      </a>
+      {% assign count = count | plus: 1 %}
+      {% if count == 4 %}{% break %}{% endif %}
+    {% endfor %}
+  {% endcapture %}
+  {% if count > 0 %}
+    <section class="vh-products"><h2>The jewellery edit</h2><div>{{ cards }}</div><a href="{{ shop_url }}">Shop the collection →</a></section>
+  {% endif %}
+  <section class="vh-gift" id="gift-guide">
+    {% if v.gift != blank %}
+      {{ v.gift | image_url: width: 1200 | image_tag: loading: 'lazy', widths: '400,600,900,1200' }}
+    {% else %}
+      <img src="{{ 'velvet-gift.webp' | asset_url }}" width="1254" height="1254" loading="lazy" alt="Gold pendant in an open velvet gift box">
+    {% endif %}
+    <div class="vh-copy">
+      <small>Choosing a gift</small>
+      <h2>Start with what <em>they love.</em></h2>
+      <p>Think of the piece they wear most. Is it a fine gold chain or a bold ring? Tell us about their style, the occasion and your budget. We’ll help you narrow it down.</p>
+      <a class="vh-button" href="{{ help }}">Get gift advice <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</div>
+<script>
+  (() => {
+    const guide = document.currentScript.previousElementSibling.querySelector('.vh-guide');
+    guide.querySelectorAll('button').forEach(button => {
+      button.addEventListener('click', () => {
+        guide.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === button));
+        guide.querySelector('p').textContent = button.dataset.note;
+      });
+    });
+  })();
+</script>
+{% schema %}
+{
+  "name":"Velvet homepage",
+  "settings":[
+    {"type":"image_picker","id":"hero","label":"Hero photo"},
+    {"type":"text","id":"kicker","label":"Eyebrow","default":"The jewellery collection"},
+    {"type":"text","id":"heading","label":"Headline","default":"A little gold."},
+    {"type":"text","id":"italic","label":"Second line","default":"A lifetime of stories."},
+    {"type":"collection","id":"collection","label":"Featured collection"},
+    {"type":"image_picker","id":"gift","label":"Gift photo"},
+    {"type":"url","id":"contact","label":"Advice page"}
+  ],
+  "max_blocks":6,
+  "blocks":[{"type":"shape","name":"Stone shape","settings":[
+    {"type":"select","id":"cut","label":"Shape","options":[{"value":"Round","label":"Round"},{"value":"Oval","label":"Oval"},{"value":"Pear","label":"Pear"},{"value":"Emerald","label":"Emerald"},{"value":"Marquise","label":"Marquise"},{"value":"Cushion","label":"Cushion"}],"default":"Oval"},
+    {"type":"text","id":"note","label":"Guide text"}
+  ]}]
+}
+{% endschema %}
