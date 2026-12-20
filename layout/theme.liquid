@@ -282,6 +282,42 @@
       var variantStock = {};
     </script>
     {{ 'jewel.css' | asset_url | stylesheet_tag }}
+  <style>
+#MainContent cart-items,#main-cart-footer,#MainContent .customer{color:#591d32}
+#MainContent cart-items.page-width{padding:clamp(24px,5vw,60px) clamp(16px,4vw,48px)}
+#MainContent cart-items .cart-item__name,#CartDrawer .cart-item__name{color:#591d32;font-weight:500;line-height:1.4}
+#MainContent cart-items .cart-item__image,#CartDrawer .cart-item__image{border-radius:8px;object-fit:contain;background:#faf7f2}
+#MainContent cart-items .cart-item,#CartDrawer .cart-item{border-bottom:1px solid #e2d6cc}
+#MainContent cart-items quantity-input,#CartDrawer quantity-input{border:1px solid #d8c9c0;border-radius:6px;min-height:44px;background:white}
+#MainContent cart-items .quantity__button,#CartDrawer .quantity__button{color:#591d32}
+#MainContent cart-items .cart__warnings{padding:clamp(36px,8vw,90px) 16px}
+#MainContent cart-items .cart__empty-text,#CartDrawer .cart__empty-text{font:400 clamp(28px,5vw,46px)/1.2 Georgia,serif;color:#591d32}
+#main-cart-footer .cart__blocks{background:#faf7f2;border:1px solid #e2d6cc;padding:24px;box-sizing:border-box;border-radius:8px}
+#main-cart-footer .totals,#CartDrawer .totals{display:flex;justify-content:space-between;gap:12px;align-items:center}
+#main-cart-footer .tax-note,#CartDrawer .tax-note{font-size:13px;line-height:1.5}
+#MainContent cart-items .cart__warnings .button,#main-cart-footer .cart__checkout-button,#CartDrawer .cart__checkout-button,#CartDrawer .cart-drawer__empty-content .button,#MainContent .customer button{background:#591d32!important;color:#fff!important;border:1px solid #591d32;border-radius:5px;min-height:48px;box-shadow:none;transition:background .2s}
+#MainContent .customer button:hover,#main-cart-footer .cart__checkout-button:hover,#CartDrawer .cart__checkout-button:hover{background:#38121f!important}
+#CartDrawer .drawer__inner{background:#faf7f2;color:#591d32;width:min(100vw,460px);max-width:100vw}
+#CartDrawer .drawer__header{border-bottom:1px solid #dfd4c9;padding:18px 0}
+#CartDrawer .drawer__heading{font:400 30px/1.2 Georgia,serif;color:#591d32}
+#CartDrawer .drawer__footer{background:#fff;border-top:1px solid #dfd4c9;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+#MainContent .customer:is(.login,.register,.reset-password,.activate){width:calc(100% - 32px);max-width:520px;margin:clamp(24px,5vw,70px) auto;padding:clamp(22px,4vw,44px);box-sizing:border-box;background:#faf7f2;border:1px solid #e2d6cc;border-radius:10px}
+#MainContent .customer h1,#MainContent .customer h2{font-family:Georgia,serif;font-weight:400;color:#591d32}
+#MainContent .customer h1{font-size:clamp(32px,5vw,48px)}
+#MainContent .customer .field{margin:16px 0;background:#fff;border:1px solid #d8c9c0;border-radius:5px;box-shadow:none}
+#MainContent .customer .field:before,#MainContent .customer .field:after{box-shadow:none!important;border:0!important}
+#MainContent .customer .field input{background:transparent;border:0!important;box-shadow:none!important;font-size:16px;min-height:52px;color:#292321}
+#MainContent .customer .field label{color:#69534f}
+#MainContent .customer:is(.login,.register,.reset-password,.activate) button{width:100%;margin:20px 0 12px}
+#MainContent .customer a{color:#591d32;text-underline-offset:4px}
+#MainContent .customer.account,#MainContent .customer.addresses,#MainContent .customer.order{max-width:1200px;margin:32px auto;padding:24px;box-sizing:border-box}
+#MainContent .customer.account>div:nth-child(2)>div{min-width:0;background:#faf7f2;border:1px solid #e2d6cc;padding:clamp(16px,3vw,30px);border-radius:8px}
+#MainContent .customer .order-history th{background:#efe5df;color:#591d32}
+#MainContent .customer .order-history td{border-color:#e2d6cc}
+#MainContent .customer :is(a,button,input,select):focus-visible,#CartDrawer :is(a,button,input):focus-visible,#MainContent cart-items :is(a,button,input):focus-visible{outline:2px solid #805d35;outline-offset:3px}
+@media(max-width:749px){#main-cart-footer .cart__blocks{width:100%;padding:18px}#main-cart-footer .cart__checkout-button{width:100%}#MainContent .customer.account>div:nth-child(2){display:flex;flex-direction:column;gap:16px}#MainContent .customer.account>div:nth-child(2)>div{width:100%;box-sizing:border-box}#MainContent .customer .link-wrapper{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}#CartDrawer .drawer__inner{padding-left:16px;padding-right:16px}}
+@media(prefers-reduced-motion:reduce){#MainContent .customer button,#CartDrawer .cart__checkout-button{transition:none}}
+</style>
   </head>
 
   <body id="{{ page_title | handle }}" class="gradient {% if settings.preloader_enable %}preloader-overflow{% endif %}">
