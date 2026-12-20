@@ -1,25 +1,55 @@
 {% if settings.use_breadcrumb %}
- {%  style %}
- .breadcrumb {background:url({{ settings.breadcrumb_image | image_url: width: 1920 }});background-repeat:no-repeat;background-size:cover;}  
- .breadcrumb a{color: rgba(var(--color-foreground),1);}  
- .breadcrumb a:hover{ color: var(--gradient-base-accent-3);}
- .breadcrumb{padding-top:{{settings.breadcrumb_padding_top}}px;padding-bottom:{{settings.breadcrumb_padding_bottom}}px;margin-bottom:{{settings.breadcrumb_margin_bottom}}px;position: relative;z-index: 1;}  
- .breadcrumb .breadcrumb_title{margin:0; text-transform: capitalize; }
- .breadcrumb a, .breadcrumb span{ display: inline-block; margin-top:1rem; font-size: 1.6rem; font-weight:400; text-transform: capitalize; } 
- .breadcrumb.text-center{text-align:center;}  
- .breadcrumb.text-start{text-align:left;}  
- .breadcrumb.text-end{text-align:right;}
- .breadcrumb:before { position: absolute; content: "";  display: block;  width: 100%;  height: 100%;  left: 0;  top: 0;  z-index: -1;background:rgba(var(--color-base-background-1));opacity:.{{settings.image_overlay_opacity}};}  
- .breadcrumb__sep{ margin: 0 25px; }
- @media screen and (max-width: 990px) {  
- .breadcrumb{padding-top:calc( {{settings.breadcrumb_padding_top}}px / 2 );padding-bottom:calc( {{settings.breadcrumb_padding_bottom}}px / 2 );margin-bottom:calc( {{settings.breadcrumb_margin_bottom}}px / 2 );}   
- }  
+{% unless request.page_type == 'index' %}
+{% style %}
+  nav.breadcrumb {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: {{ settings.banner_height_desktop | default: 180 }}px;
+    margin: 0 0 {{ settings.breadcrumb_margin_bottom }}px;
+    padding: 10px 0;
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
+    overflow-wrap: anywhere;
+    color: #fff9ec;
+    background: radial-gradient(ellipse at 50% 120%, #824047, #491c2a 65%, #2a101d);
+    position: relative;
+    isolation: isolate;
+    {% if settings.breadcrumb_image != blank %}
+      background-image: linear-gradient(rgba(25,9,17,{{ settings.image_overlay_opacity | divided_by: 100.0 }}),rgba(25,9,17,{{ settings.image_overlay_opacity | divided_by: 100.0 }})),url('{{ settings.breadcrumb_image | image_url: width: 2560 }}');
+      background-position: {{ settings.breadcrumb_image.presentation.focal_point | default: 'center' }};
+      background-size: cover;
+    {% endif %}
+  }
+  .breadcrumb .page-width {width:100%; margin:auto; padding-block:0}
+  .breadcrumb .breadcrumb_title {color:inherit; margin:0 0 6px; font-size:clamp(26px,3vw,44px); line-height:1.15}
+  nav.breadcrumb a, nav.breadcrumb span {color:inherit; font-size:15px; line-height:1.5}
+  nav.breadcrumb a:hover {text-decoration:underline}
+  .breadcrumb .breadcrumb__sep {margin:0 12px; color:#efd09c}
+  .breadcrumb.text-center {text-align:center}
+  .breadcrumb.text-start {text-align:left}
+  .breadcrumb.text-end {text-align:right}
+  .breadcrumb .banner-filigree {position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none}
+  @media (max-width:749px) {
+    nav.breadcrumb {min-height:{{ settings.banner_height_mobile | default: 120 }}px}
+    .breadcrumb .banner-filigree {opacity:.55}
+  }
 {% endstyle %}
-{% unless template == 'index' %}
-<nav class="breadcrumb text-{{ settings.breadcrumb_style }}"  aria-label="breadcrumbs">
+<nav class="breadcrumb text-{{ settings.breadcrumb_style }}" aria-label="Breadcrumbs">
+  {% if settings.breadcrumb_image == blank %}
+    <svg class="banner-filigree" viewBox="0 0 1440 200" preserveAspectRatio="none" fill="none" stroke="#eac087" aria-hidden="true">
+      <g id="banner-chain">
+        <path opacity=".55" d="M-30 178Q150 250 385 -20M-30 166Q150 238 372 -20M-10 65Q120 190 290 -10"/>
+        <path stroke-dasharray="2 5" d="M-30 172Q150 244 378 -20"/>
+        <path d="M120 118l9 14-9 14-9-14zM120 121v22M112 132h16"/>
+        <path fill="#ffe2af" d="M224 112l2 10 9 2-9 2-2 10-2-10-9-2 9-2z"/>
+      </g>
+      <use href="#banner-chain" transform="translate(1440 0) scale(-1 1)"/>
+    </svg>
+  {% endif %}
   <div class="page-width">
-    <div class="row"> 
-    {% if template contains 'product' %}
+    <div>
+{% if template contains 'product' %}
     <h1 class="breadcrumb_title">{{ 'general.breadcrumbs.products' | t }}</h1>
     {% if collection %}
     <a href="/" title="{{ 'general.breadcrumbs.home_link_title' | t }}">{{ 'general.breadcrumbs.home' | t }}</a> 
