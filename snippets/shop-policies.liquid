@@ -1,0 +1,10 @@
+{% if shop.shipping_policy.url != blank or shop.refund_policy.url != blank %}
+  <div class="shop-policies">
+    {% if shop.shipping_policy.url != blank %}
+      <a href="{{ shop.shipping_policy.url }}">{{ shop.shipping_policy.title | escape }}</a>
+    {% endif %}
+    {% if shop.refund_policy.url != blank %}
+      <a href="{{ shop.refund_policy.url }}">{{ shop.refund_policy.title | escape }}</a>
+    {% endif %}
+  </div>
+{% endif %}

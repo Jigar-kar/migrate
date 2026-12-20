@@ -1,0 +1,47 @@
+{% assign hero = section.settings %}
+{% assign photo = hero.image | default: hero.collection.featured_image | default: collections.all.products.first.featured_image %}
+<section class="jewel" aria-labelledby="Jewel-{{ section.id }}">
+  <div class="jewel-copy">
+    <svg aria-hidden="true" width="72" height="36" viewBox="0 0 72 36" fill="none" stroke="currentColor">
+      <path d="M1 18H24L36 2L48 18L36 34L24 18M48 18H71M36 2V34M24 18H48"/>
+    </svg>
+    <p>{{ hero.kicker | escape }}</p>
+    <h1 id="Jewel-{{ section.id }}">{{ hero.title | escape }} <em>{{ hero.accent | escape }}</em></h1>
+    <a href="{{ hero.collection.url | default: routes.all_products_collection_url }}">{{ hero.button | escape }} <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="jewel-art">
+    {% if photo != blank %}
+      {{ photo | image_url: width: 1800 | image_tag: widths: '360, 540, 750, 960, 1200, 1500, 1800', sizes: '(max-width: 749px) 100vw, 52vw', loading: 'eager', fetchpriority: 'high' }}
+    {% else %}
+      {{ 'product-1' | placeholder_svg_tag }}
+    {% endif %}
+  </div>
+  <nav aria-label="Shop jewellery">
+    <a href="{{ routes.all_products_collection_url }}">All jewellery</a>
+    {% for block in section.blocks %}
+      {% assign group = block.settings.collection %}
+      {% if group.url != blank %}
+        <a href="{{ group.url }}" {{ block.shopify_attributes }}>{{ block.settings.label | default: group.title | escape }}</a>
+      {% endif %}
+    {% endfor %}
+  </nav>
+</section>
+{% schema %}
+{
+  "name": "Jewellery landing",
+  "settings": [
+    {"type":"image_picker","id":"image","label":"Portrait image"},
+    {"type":"text","id":"kicker","label":"Eyebrow","default":"The jewellery edit"},
+    {"type":"text","id":"title","label":"Heading","default":"Everyday"},
+    {"type":"text","id":"accent","label":"Italic line","default":"radiance"},
+    {"type":"text","id":"button","label":"Button label","default":"Shop the edit"},
+    {"type":"collection","id":"collection","label":"Featured collection"}
+  ],
+  "max_blocks": 4,
+  "blocks": [{"type":"link","name":"Collection link","settings":[
+    {"type":"collection","id":"collection","label":"Collection"},
+    {"type":"text","id":"label","label":"Custom label"}
+  ]}],
+  "presets":[{"name":"Jewellery landing"}]
+}
+{% endschema %}

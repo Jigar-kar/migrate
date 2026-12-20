@@ -281,6 +281,7 @@
     }
       var variantStock = {};
     </script>
+    {{ 'jewel.css' | asset_url | stylesheet_tag }}
   </head>
 
   <body id="{{ page_title | handle }}" class="gradient {% if settings.preloader_enable %}preloader-overflow{% endif %}">
