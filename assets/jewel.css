@@ -77,3 +77,75 @@ body :is(.jewel,.shop-policies,.product-grid,.product__info-container,.cart__cta
 @keyframes jewel-focus {from{transform:scale(1.08)}to{transform:scale(1)}}
 @keyframes jewel-rise {from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @keyframes jewel-draw {from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+
+/* Square shopping tiles. The theme's ratio wrappers use percentage spacers. */
+.card-wrapper .card__inner.ratio {
+  --ratio-percent: 100% !important;
+  align-self: start;
+  width: 100%;
+}
+.card-wrapper .card__inner .card__media,
+.card-wrapper .card__inner .article-card__image {
+  border-radius: 0;
+  padding-bottom: 0 !important;
+}
+.product__modal-opener--image .product__media,
+noscript .product__media:has(img) {
+  padding-top: 100% !important;
+  border-radius: 0 !important;
+}
+.card-wrapper .card__media .media > img,
+.product__modal-opener--image .product__media > img:not(.zoomImg),
+.thumbnail-list .thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain !important;
+}
+body .cart-item img.cart-item__image,
+body .jewel-related-card img,
+body .recently-product .product-images img,
+body .catalog-card :is(img,svg) {
+  aspect-ratio: 1 / 1;
+  height: auto !important;
+  border-radius: 0 !important;
+  object-fit: contain;
+}
+body .catalog-card :is(img,svg) { object-fit: cover; }
+body .catalog-card:hover img { transform: none; }
+
+/* Keep the adjacent text from stretching the image row. */
+.jewel .jewel-art,
+.ed-image,
+.edit-preview .edit-art {
+  width: 100%;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 1 / 1;
+  align-self: center;
+  position: relative;
+  overflow: hidden;
+}
+.ed-image > :is(img,svg),
+.edit-art > :is(img,svg) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  object-fit: cover;
+}
+.thumbnail-list .thumbnail-list__item .thumbnail {
+  left: 0;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 0;
+  overflow: hidden;
+}
+.thumbnail-list .thumbnail-list__item .thumbnail > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
