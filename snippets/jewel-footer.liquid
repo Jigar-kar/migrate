@@ -1,0 +1,72 @@
+{{ 'jewel-footer.css' | asset_url | stylesheet_tag }}
+{% assign prefs = section.settings %}
+{% assign contact = prefs.jewel_contact | default: pages.contact.url %}
+<footer class="jf">
+  <div class="jf-inner">
+    <div class="jf-rule" aria-hidden="true">
+      <svg width="54" height="28" viewBox="0 0 54 28">
+        <path style="fill:none;stroke:currentColor" d="M0 14H11L27 1L43 14L27 27L11 14H43H54M27 1L21 14L27 27L33 14Z"/>
+      </svg>
+    </div>
+    <div class="jf-grid">
+      <div class="jf-brand">
+        <a href="{{ routes.root_url }}">
+          {% if prefs.jewel_logo != blank %}
+            {{ prefs.jewel_logo | image_url: width: 400 | image_tag: loading: 'lazy', alt: shop.name }}
+          {% else %}
+            {{ shop.name | escape }}
+          {% endif %}
+        </a>
+        {% if prefs.jewel_note != blank %}<p>{{ prefs.jewel_note | escape }}</p>{% endif %}
+        {% if prefs.show_social %}
+          {% assign networks = 'instagram,facebook,pinterest,tiktok,youtube,twitter' | split: ',' %}
+          <div class="jf-social">
+            {% for network in networks %}
+              {% assign field = 'social_' | append: network | append: '_link' %}
+              {% if settings[field] contains 'https://' %}
+                <a href="{{ settings[field] | escape }}">{{ network | capitalize }}</a>
+              {% endif %}
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+      <nav aria-label="Footer shopping">
+        <h2>Shop</h2>
+        {% for item in prefs.jewel_shop.links %}
+          <a href="{{ item.url }}">{{ item.title | escape }}</a>
+        {% else %}
+          <a href="{{ routes.all_products_collection_url }}">All jewellery</a>
+          <a href="{{ routes.search_url }}">Search</a>
+          <a href="{{ routes.cart_url }}">Shopping bag</a>
+        {% endfor %}
+      </nav>
+      <nav aria-label="Footer customer care">
+        <h2>Customer care</h2>
+        {% for item in prefs.jewel_help.links %}
+          <a href="{{ item.url }}">{{ item.title | escape }}</a>
+        {% else %}
+          {% if shop.customer_accounts_enabled %}<a href="{{ routes.account_url }}">My account</a>{% endif %}
+          {% for policy in shop.policies %}
+            {% if policy.body != blank %}<a href="{{ policy.url }}">{{ policy.title | escape }}</a>{% endif %}
+          {% endfor %}
+          {% if contact != blank %}<a href="{{ contact }}">Contact us</a>{% endif %}
+          {% if pages.wishlist.url != blank %}<a href="{{ pages.wishlist.url }}">Wishlist</a>{% endif %}
+        {% endfor %}
+      </nav>
+      <div class="jf-help">
+        <h2>Need a hand?</h2>
+        <p>Ask us about sizing, gifts or an order.</p>
+        <a href="{{ contact | default: routes.search_url }}">{% if contact != blank %}Get in touch{% else %}Search the store{% endif %} <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="jf-base">
+      <small>© {{ 'now' | date: '%Y' }} {{ shop.name | escape }}</small>
+      {% if prefs.payment_enable and shop.enabled_payment_types.size > 0 %}
+        <div class="jf-pay" role="group" aria-label="Payment methods">
+          {% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}
+        </div>
+      {% endif %}
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>

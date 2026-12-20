@@ -1,3 +1,6 @@
+{% if section.settings.jewel_layout %}
+  {% render 'jewel-footer', section: section %}
+{% else %}
 {% comment %}theme-check-disable UndefinedObject{% endcomment %}
 {{ 'section-footer.css' | asset_url | stylesheet_tag }}
 <link rel="stylesheet" href="{{ 'component-newsletter.css' | asset_url }}" media="print" onload="this.media='all'">
@@ -397,6 +400,7 @@
   }    
   {%  endunless %}
 {%- endstyle -%}
+{% endif %}
 {% schema %}
 {
   "name": "t:sections.footer.name",
@@ -764,6 +768,12 @@
     }
   ],
   "settings": [
+    {"type":"checkbox","id":"jewel_layout","label":"Use jewellery footer","default":true,"info":"Turn off to use the original footer blocks."},
+    {"type":"image_picker","id":"jewel_logo","label":"Jewellery footer logo"},
+    {"type":"text","id":"jewel_note","label":"Brand line","default":"Jewellery for everyday wear and special occasions."},
+    {"type":"link_list","id":"jewel_shop","label":"Shopping menu"},
+    {"type":"link_list","id":"jewel_help","label":"Customer care menu"},
+    {"type":"url","id":"jewel_contact","label":"Contact page"},
      {
       "type":"checkbox",
       "id":"page_full_width",
