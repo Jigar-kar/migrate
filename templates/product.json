@@ -1,1 +1,152 @@
-{"sections":{"main":{"type":"main-product","blocks":{"title":{"type":"title","settings":{}},"8479fece-1075-4e23-a80f-1b14148d7327":{"type":"rating","settings":{}},"price":{"type":"price","settings":{}},"judge_me_reviews_preview_badge_MBtT6V":{"type":"shopify:\/\/apps\/judge-me-reviews\/blocks\/preview_badge\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8","settings":{}},"variant_picker":{"type":"variant_picker","settings":{"picker_type":"button","picker_method":"custom_color"}},"share":{"type":"share","settings":{"share_label":"Share"}},"quantity_selector":{"type":"quantity_selector","settings":{}},"4c6c3629-d7b7-42eb-bd05-e2189e5f2c29":{"type":"deal","settings":{}},"buy_buttons":{"type":"buy_buttons","settings":{"show_dynamic_checkout":true}},"description":{"type":"description","settings":{}},"aaf87585-b431-450a-b729-7571194cf977":{"type":"collapsible_tab","settings":{"heading":"Shipping Information","icon":"check_mark","content":"","page":"shipping-information"}}},"block_order":["title","8479fece-1075-4e23-a80f-1b14148d7327","price","judge_me_reviews_preview_badge_MBtT6V","variant_picker","quantity_selector","4c6c3629-d7b7-42eb-bd05-e2189e5f2c29","buy_buttons","description","aaf87585-b431-450a-b729-7571194cf977","share"],"settings":{"page_full_width":true,"page_full_width_spacing":true,"enable_sticky_info":true,"enable_product_zoom":"zoom","gallery_layout":"thumbnail","stacked_column_alignment":"one","thumb_carousel_layout":"thumbnail_slider_left","media_size":"small","meta_style":"one-half","hide_variants":false,"enable_video_looping":false,"tab_position":"bottom","tab_style":"tab","show_wishlist":true,"show_review_tab":true,"enable_sticky_bar":false,"sidebar_settings":"no-sidebar","show_menu":false,"menu_title":"Heading","linklist":"main-menu","show_image":true,"sidebar_title":"shopping","sidebar_button":"Shop Now","sidebar_link":"\/","show_collection":true,"collection_title":"Heading","collection":"dummy-collection1","collection_limit":5,"enable_enquiry":true,"padding_top":0,"padding_bottom":0,"display_back_in_stock":true,"notify_text":"","notify_error":"","show_adv_product":false,"choose_label":"Choose style"}},"1655529390db0055f3":{"type":"apps","settings":{"include_margins":true}},"product-recommendations":{"type":"product-recommendations","settings":{"page_full_width":true,"page_full_width_spacing":true,"heading":"Recommended Products","heading_size":"h1","products_to_show":5,"columns_desktop":5,"color_scheme":"background-1","image_ratio":"adapt","show_secondary_image":true,"show_vendor":false,"show_rating":true,"padding_top":52,"padding_bottom":0}},"recent-products":{"type":"recent-products","settings":{"heading":"Recently Viewed"}}},"order":["main","1655529390db0055f3","product-recommendations","recent-products"]}
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "8479fece-1075-4e23-a80f-1b14148d7327": {
+          "type": "rating",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "judge_me_reviews_preview_badge_MBtT6V": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "picker_method": "custom_color"
+          }
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "4c6c3629-d7b7-42eb-bd05-e2189e5f2c29": {
+          "type": "deal",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "aaf87585-b431-450a-b729-7571194cf977": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping Information",
+            "icon": "check_mark",
+            "content": "",
+            "page": "shipping-information"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "8479fece-1075-4e23-a80f-1b14148d7327",
+        "price",
+        "judge_me_reviews_preview_badge_MBtT6V",
+        "variant_picker",
+        "quantity_selector",
+        "4c6c3629-d7b7-42eb-bd05-e2189e5f2c29",
+        "buy_buttons",
+        "description",
+        "aaf87585-b431-450a-b729-7571194cf977",
+        "share"
+      ],
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": true,
+        "enable_sticky_info": true,
+        "enable_product_zoom": "zoom",
+        "gallery_layout": "thumbnail",
+        "stacked_column_alignment": "one",
+        "thumb_carousel_layout": "thumbnail_slider_left",
+        "media_size": "large",
+        "meta_style": "one-half",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "tab_position": "bottom",
+        "tab_style": "tab",
+        "show_wishlist": true,
+        "show_review_tab": true,
+        "enable_sticky_bar": true,
+        "sidebar_settings": "no-sidebar",
+        "show_menu": false,
+        "menu_title": "Heading",
+        "linklist": "main-menu",
+        "show_image": true,
+        "sidebar_title": "shopping",
+        "sidebar_button": "Shop Now",
+        "sidebar_link": "/",
+        "show_collection": true,
+        "collection_title": "Heading",
+        "collection": "dummy-collection1",
+        "collection_limit": 5,
+        "enable_enquiry": true,
+        "padding_top": 24,
+        "padding_bottom": 40,
+        "display_back_in_stock": true,
+        "notify_text": "",
+        "notify_error": "",
+        "show_adv_product": false,
+        "choose_label": "Choose style"
+      }
+    },
+    "1655529390db0055f3": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "product-recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "page_full_width": true,
+        "page_full_width_spacing": true,
+        "heading": "You may also love",
+        "heading_size": "h1",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "padding_top": 52,
+        "padding_bottom": 40
+      }
+    },
+    "recent-products": {
+      "type": "recent-products",
+      "settings": {
+        "heading": "Recently Viewed"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1655529390db0055f3",
+    "product-recommendations",
+    "recent-products"
+  ]
+}
