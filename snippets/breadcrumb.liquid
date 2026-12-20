@@ -29,6 +29,7 @@
   .breadcrumb.text-center {text-align:center}
   .breadcrumb.text-start {text-align:left}
   .breadcrumb.text-end {text-align:right}
+  nav.breadcrumb .banner-filigree, nav.breadcrumb .banner-filigree * {fill:none!important;stroke:#edc28c;stroke-width:1;opacity:.84}
   .breadcrumb .banner-filigree {position:absolute; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none}
   @media (max-width:749px) {
     nav.breadcrumb {min-height:{{ settings.banner_height_mobile | default: 120 }}px}
@@ -71,7 +72,7 @@
     {% if template == 'list-collections' %}
     <h1 class="breadcrumb_title">{{ 'general.breadcrumbs.all_collections' | t }}</h1>
     {% else %}
-    <h1 class="breadcrumb_title">{{ 'general.breadcrumbs.collection' | t }}</h1>
+    <h1 class="breadcrumb_title">{% if collection.handle == 'all' %}All jewellery{% else %}{{ collection.title | escape }}{% endif %}</h1>
     <a href="/" title="{{ 'general.breadcrumbs.home_link_title' | t }}">{{ 'general.breadcrumbs.home' | t }}</a>
 
     <span aria-hidden="true" class="breadcrumb__sep">/</span>
