@@ -7,6 +7,7 @@ if (!customElements.get('media-gallery')) {
         viewer: this.querySelector('[id^="GalleryViewer"]'),
         thumbnails: this.querySelector('[id^="GalleryThumbnails"]')
       }
+      this.setupCollage();
       this.mql = window.matchMedia('(min-width: 750px)');
       if (!this.elements.thumbnails) return;
 
@@ -15,6 +16,39 @@ if (!customElements.get('media-gallery')) {
         mediaToSwitch.querySelector('button').addEventListener('click', this.setActiveMedia.bind(this, mediaToSwitch.dataset.target, false));
       });
       if (this.dataset.desktopLayout !== 'stacked' && this.mql.matches) this.removeListSemantic();
+    }
+
+    setupCollage() {
+      const list = this.elements.viewer?.querySelector('.product__media-list');
+      if (!list || !this.closest('.main-product_info')) return;
+      const tiles = [...list.children];
+      // Leave video and 3D controls in the standard media viewer.
+      if (!tiles.length || tiles.some(tile => !tile.querySelector('.product__modal-opener--image'))) return;
+      this.classList.add('photo-collage');
+      if (tiles.length <= 4) return;
+
+      const toggle = document.createElement('button');
+      const extra = tiles.length - 4;
+      toggle.type = 'button';
+      toggle.className = 'collage-toggle';
+      toggle.setAttribute('aria-controls', list.id);
+      const update = () => {
+        const expanded = this.classList.contains('show-all-photos');
+        toggle.setAttribute('aria-expanded', String(expanded));
+        toggle.setAttribute('aria-label', expanded ? 'Show fewer photos' : 'Show ' + extra + ' more photo' + (extra === 1 ? '' : 's'));
+        toggle.textContent = expanded ? 'Show fewer' : '+' + extra;
+        list.children[3].append(toggle);
+      };
+      toggle.addEventListener('click', () => {
+        const expanded = this.classList.toggle('show-all-photos');
+        update();
+        const target = expanded ? list.children[4].querySelector('.product__media-toggle') : toggle;
+        target.focus({ preventScroll: true });
+        target.scrollIntoView({ block: 'nearest' });
+      });
+      update();
+      // Variant selection moves its photo to the start of the list.
+      new MutationObserver(update).observe(list, { childList: true });
     }
 
     onSlideChanged(event) {
