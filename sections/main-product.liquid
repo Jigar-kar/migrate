@@ -1540,6 +1540,27 @@
         });
       });
   </script>
+{% style %}
+#MainProduct-{{ section.id }}{color:#292321;background:#faf7f2}
+#MainProduct-{{ section.id }} .product__title h1{font:400 clamp(28px,4vw,48px)/1.15 Georgia,serif;color:#591d32;letter-spacing:-.025em;margin:0 0 12px}
+#MainProduct-{{ section.id }} .product__info-container>*+*{margin-top:16px;margin-bottom:16px}
+#MainProduct-{{ section.id }} .price{color:#591d32;font-size:clamp(18px,2vw,24px)}
+#MainProduct-{{ section.id }} .product__media{background:#fff;border-radius:8px;overflow:hidden}
+#MainProduct-{{ section.id }} .thumbnail{border:1px solid #dfd4c9;border-radius:5px;overflow:hidden}
+#MainProduct-{{ section.id }} .thumbnail[aria-current=true]{border:2px solid #591d32}
+#MainProduct-{{ section.id }} .product-form__input{flex-wrap:wrap;gap:8px}
+#MainProduct-{{ section.id }} .product-form__input input[type=radio]+label{min-height:44px;border-color:#d8c9c0;border-radius:5px}
+#MainProduct-{{ section.id }} .product-form__input input[type=radio]:checked+label{outline:2px solid #591d32;outline-offset:2px}
+#MainProduct-{{ section.id }} .product-form__submit{background:#591d32!important;color:#fff!important;min-height:54px;border:1px solid #591d32;border-radius:5px;font-size:16px;letter-spacing:.04em;transition:background .2s}
+#MainProduct-{{ section.id }} .product-form__submit:hover:not(:disabled){background:#38121f!important}
+#MainProduct-{{ section.id }} .product-form__submit:disabled{opacity:.55}
+#MainProduct-{{ section.id }} .quantity{border:1px solid #d8c9c0;background:#fff;border-radius:5px;min-height:44px}
+#MainProduct-{{ section.id }} .product__description{line-height:1.75;color:#493d39}
+#MainProduct-{{ section.id }} .accordion{border-color:#dfd4c9}
+#MainProduct-{{ section.id }} :focus-visible{outline:2px solid #805d35;outline-offset:3px}
+@media(max-width:749px){#MainProduct-{{ section.id }} .product__info-wrapper{padding:20px 16px!important}#MainProduct-{{ section.id }} .product-form__submit{width:100%}#MainProduct-{{ section.id }} .product__title h1{font-size:30px}}
+@media(prefers-reduced-motion:reduce){#MainProduct-{{ section.id }} .product-form__submit{transition:none}}
+{% endstyle %}
 {% schema %}
   {
   "name": "t:sections.main-product.name",
