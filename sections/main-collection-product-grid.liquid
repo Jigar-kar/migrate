@@ -1,4 +1,6 @@
-{% render 'diamond-listing-picker' %}
+{% unless template.suffix == 'diamond-shapes' %}
+  {% render 'diamond-listing-picker' %}
+{% endunless %}
 {% if collection.all_products_count == 0 and current_tags == blank %}
   {% render 'collection-preview' %}
 {% else %}
