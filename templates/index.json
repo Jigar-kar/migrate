@@ -897,8 +897,7 @@
       "type": "catalog-home",
       "settings": {
         "heading": "Explore our collections"
-      },
-      "disabled": true
+      }
     },
     "trending_edit": {
       "type": "featured-collection",
@@ -1031,7 +1030,7 @@
       "settings": {
         "page_full_width": false,
         "page_full_width_spacing": false,
-        "title": "Discover all jewellery",
+        "title": "Browse the jewellery collection",
         "heading_size": "h1",
         "sub_heading": "",
         "description": "",
@@ -1040,12 +1039,12 @@
         "button_style_secondary": false,
         "column_alignment": "center",
         "collection": "all",
-        "products_to_show": 8,
+        "products_to_show": 12,
         "columns_desktop": 4,
         "show_view_all": true,
         "view_all_style": "solid",
         "color_scheme": "background-1",
-        "image_ratio": "adapt",
+        "image_ratio": "square",
         "show_secondary_image": true,
         "show_vendor": false,
         "show_new_tag": false,
@@ -1065,30 +1064,31 @@
         "swipe_on_mobile": false,
         "arrow_on_mobile": false,
         "columns_mobile": "2"
-      },
-      "disabled": true
+      }
     },
     "editorial_moments": {
       "type": "luxury-editorial",
       "settings": {
-        "collection": "trending-jewelry",
-        "kicker": "The everyday edit",
-        "heading": "Small details. Lasting impressions.",
-        "description": "Find pieces that feel like you, from everyday favourites to statement jewellery.",
-        "button": "Explore the edit"
-      },
-      "disabled": true
+        "collection": "bangles",
+        "kicker": "The bangle edit",
+        "heading": "Build your everyday stack",
+        "description": "Start with one slim bangle. Add a contrasting texture or a wider band when you want a little more definition.",
+        "button": "Shop bangles",
+        "image": "shopify://shop_images/product_grid.jpg",
+        "reverse": true
+      }
     },
     "editorial_gifting": {
       "type": "luxury-editorial",
       "settings": {
         "collection": "wedding-rings",
-        "kicker": "Meaningful moments",
-        "heading": "A little more than a gift.",
-        "description": "Discover jewellery for celebrations, milestones and the people who matter.",
-        "button": "Discover jewellery"
-      },
-      "disabled": true
+        "kicker": "Wedding rings",
+        "heading": "Find a band that feels like you",
+        "description": "A narrow band leaves room to stack. A wider profile makes a statement on its own. Explore the shapes side by side.",
+        "button": "Explore wedding rings",
+        "image": "shopify://shop_images/video_pop_up.png",
+        "reverse": false
+      }
     },
     "velvet": {
       "type": "velvet-home",
@@ -1149,15 +1149,15 @@
   },
   "order": [
     "velvet",
-    "landing",
     "catalog_home",
-    "trending_edit",
     "editorial_moments",
+    "all_jewellery",
+    "editorial_gifting",
+    "57a0c164-1f0f-431f-9a00-facd80ae8b22",
+    "landing",
+    "trending_edit",
     "bangle_edit",
     "wedding_edit",
-    "editorial_gifting",
-    "all_jewellery",
-    "57a0c164-1f0f-431f-9a00-facd80ae8b22",
     "bf059b5f-860d-4006-9cd7-fc4b068e7cc7",
     "23e21bf2-14f3-498e-a9b6-ffec527051e4",
     "67939cbb-4c4c-43c6-af7d-2a64a8e124c6",
